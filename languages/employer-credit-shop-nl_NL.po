@@ -1,0 +1,1643 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Employer Credit Shop 1.8.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/employer-credit-shop\n"
+"Last-Translator: Rubberplants\n"
+"Language-Team: Nederlands\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-21T08:28:36+00:00\n"
+"PO-Revision-Date: 2026-04-21T08:28:36+00:00\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: employer-credit-shop\n"
+
+#. Plugin Name of the plugin
+#: employer-credit-shop.php
+msgid "Employer Credit Shop"
+msgstr "Employer Credit Shop"
+
+#. Description of the plugin
+#: employer-credit-shop.php
+msgid "WooCommerce-based system where employers offer employees a one-time credit to spend on products via token-based shopping."
+msgstr "WooCommerce-gebaseerd systeem waarmee werkgevers medewerkers eenmalig credits geven om aan producten te besteden."
+
+#. Author of the plugin
+#: employer-credit-shop.php
+msgid "Rubberplants"
+msgstr "Rubberplants"
+
+#: admin/class-ecs-admin-exports.php:23
+msgid "Exports"
+msgstr "Exports"
+
+#: admin/class-ecs-admin-exports.php:59
+#, php-format
+msgid "%d paid order"
+msgid_plural "%d paid orders"
+msgstr[0] "%d betaalde bestelling"
+msgstr[1] "%d betaalde bestellingen"
+
+#: admin/class-ecs-admin-exports.php:68
+msgid "Download picking slip (PDF)"
+msgstr "Download picklijst (PDF)"
+
+#: admin/class-ecs-admin-exports.php:75
+msgid "Download order slips (PDF)"
+msgstr "Download pakbonnen (PDF)"
+
+#: admin/class-ecs-admin-exports.php:79
+msgid "Includes processing and completed orders for this shop."
+msgstr "Bevat bestellingen met de status 'in behandeling' en 'voltooid' voor deze shop."
+
+#: admin/class-ecs-admin-exports.php:178
+#: admin/class-ecs-admin-invite.php:457
+#: admin/class-ecs-admin-invite.php:475
+msgid "Invalid shop."
+msgstr "Ongeldige shop."
+
+#: admin/class-ecs-admin-exports.php:181
+#: admin/class-ecs-admin-invite.php:346
+#: admin/class-ecs-admin-invite.php:377
+#: admin/class-ecs-admin-invite.php:404
+#: admin/class-ecs-admin-invite.php:434
+#: admin/class-ecs-admin-invite.php:461
+#: admin/class-ecs-admin-invite.php:479
+msgid "Unauthorized."
+msgstr "Niet geautoriseerd."
+
+#: admin/class-ecs-admin-exports.php:185
+msgid "Invalid request."
+msgstr "Ongeldig verzoek."
+
+#: admin/class-ecs-admin-exports.php:188
+msgid "Dompdf is not installed. Run \"composer install\" in the plugin directory."
+msgstr "Dompdf is niet geïnstalleerd. Voer \"composer install\" uit in de plugin-map."
+
+#: admin/class-ecs-admin-invite.php:31
+msgid "Invites"
+msgstr "Uitnodigingen"
+
+#: admin/class-ecs-admin-invite.php:73
+msgid "Saving…"
+msgstr "Opslaan…"
+
+#: admin/class-ecs-admin-invite.php:74
+#: admin/class-ecs-admin-invite.php:191
+msgid "Save and send"
+msgstr "Opslaan en verzenden"
+
+#: admin/class-ecs-admin-invite.php:75
+msgid "Save only"
+msgstr "Alleen opslaan"
+
+#: admin/class-ecs-admin-invite.php:76
+msgid "invited"
+msgstr "uitgenodigd"
+
+#: admin/class-ecs-admin-invite.php:77
+msgid "skipped (already invited)"
+msgstr "overgeslagen (al uitgenodigd)"
+
+#: admin/class-ecs-admin-invite.php:78
+msgid "Invite resent successfully."
+msgstr "Uitnodiging opnieuw verzonden."
+
+#: admin/class-ecs-admin-invite.php:79
+msgid "Resend invite email?"
+msgstr "Uitnodigingsmail opnieuw versturen?"
+
+#: admin/class-ecs-admin-invite.php:80
+msgid "Are you sure you want to delete this invite?"
+msgstr "Weet je zeker dat je deze uitnodiging wilt verwijderen?"
+
+#: admin/class-ecs-admin-invite.php:81
+msgid "Are you sure? This user has already activated their account."
+msgstr "Weet je het zeker? Deze gebruiker heeft zijn account al geactiveerd."
+
+#: admin/class-ecs-admin-invite.php:82
+msgid "Invite revoked. The user has been reset to invited status."
+msgstr "Uitnodiging ingetrokken. De gebruiker staat weer op de status 'uitgenodigd'."
+
+#: admin/class-ecs-admin-invite.php:83
+#: includes/class-ecs-auth.php:511
+msgid "Something went wrong. Please try again."
+msgstr "Er ging iets mis. Probeer het opnieuw."
+
+#: admin/class-ecs-admin-invite.php:146
+msgid "Invite Email Message"
+msgstr "Bericht in uitnodigingsmail"
+
+#: admin/class-ecs-admin-invite.php:148
+msgid "Optional personalized message from the employer, shown in the invite email."
+msgstr "Optioneel persoonlijk bericht van de werkgever, getoond in de uitnodigingsmail."
+
+#: admin/class-ecs-admin-invite.php:151
+msgid "Save message"
+msgstr "Bericht opslaan"
+
+#: admin/class-ecs-admin-invite.php:153
+msgid "Saved!"
+msgstr "Opgeslagen!"
+
+#: admin/class-ecs-admin-invite.php:162
+#: includes/class-ecs-order-received.php:113
+#: templates/cart-drawer.php:55
+#: templates/single-shop.php:148
+msgid "Total"
+msgstr "Totaal"
+
+#: admin/class-ecs-admin-invite.php:166
+#: admin/class-ecs-admin-invite.php:252
+msgid "Invited"
+msgstr "Uitgenodigd"
+
+#: admin/class-ecs-admin-invite.php:170
+#: admin/class-ecs-admin-invite.php:256
+msgid "Active"
+msgstr "Actief"
+
+#: admin/class-ecs-admin-invite.php:174
+#: admin/class-ecs-admin-invite.php:260
+#: admin/class-ecs-admin-invite.php:317
+msgid "Completed"
+msgstr "Voltooid"
+
+#: admin/class-ecs-admin-invite.php:184
+msgid "Add Invites"
+msgstr "Uitnodigingen toevoegen"
+
+#: admin/class-ecs-admin-invite.php:187
+msgid "Enter email addresses — one per line, or separated by commas or semicolons"
+msgstr "Voer e-mailadressen in — één per regel, of gescheiden door komma's of puntkomma's"
+
+#: admin/class-ecs-admin-invite.php:196
+msgid "Send invite emails immediately"
+msgstr "Uitnodigingsmails direct versturen"
+
+#. translators: %d: number of tokens per employee
+#: admin/class-ecs-admin-invite.php:205
+#, php-format
+msgid "Each employee will receive %d credits."
+msgstr "Elke medewerker ontvangt %d credits."
+
+#: admin/class-ecs-admin-invite.php:212
+msgid "Please set a credit balance in the Shop Settings above before sending invites."
+msgstr "Stel hierboven bij de Shop-instellingen een credit-saldo in voordat je uitnodigingen verstuurt."
+
+#: admin/class-ecs-admin-invite.php:227
+msgid "No invites yet. Add email addresses above to get started."
+msgstr "Nog geen uitnodigingen. Voeg hierboven e-mailadressen toe om te beginnen."
+
+#: admin/class-ecs-admin-invite.php:248
+msgid "All"
+msgstr "Alle"
+
+#: admin/class-ecs-admin-invite.php:268
+msgid "Email"
+msgstr "E-mail"
+
+#: admin/class-ecs-admin-invite.php:269
+msgid "Status"
+msgstr "Status"
+
+#: admin/class-ecs-admin-invite.php:270
+msgid "Credits"
+msgstr "Credits"
+
+#: admin/class-ecs-admin-invite.php:271
+msgid "Dates"
+msgstr "Datums"
+
+#: admin/class-ecs-admin-invite.php:272
+msgid "Actions"
+msgstr "Acties"
+
+#. translators: %s: date string
+#: admin/class-ecs-admin-invite.php:290
+#, php-format
+msgid "Invited: %s"
+msgstr "Uitgenodigd: %s"
+
+#. translators: %s: date string
+#: admin/class-ecs-admin-invite.php:294
+#, php-format
+msgid "Activated: %s"
+msgstr "Geactiveerd: %s"
+
+#. translators: %s: date string
+#: admin/class-ecs-admin-invite.php:298
+#, php-format
+msgid "Completed: %s"
+msgstr "Voltooid: %s"
+
+#: admin/class-ecs-admin-invite.php:307
+msgid "Resend"
+msgstr "Opnieuw verzenden"
+
+#: admin/class-ecs-admin-invite.php:310
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: admin/class-ecs-admin-invite.php:314
+msgid "Revoke"
+msgstr "Intrekken"
+
+#: admin/class-ecs-admin-invite.php:342
+msgid "Please enter at least one email address."
+msgstr "Voer ten minste één e-mailadres in."
+
+#: admin/class-ecs-admin-invite.php:354
+msgid "No valid email addresses found."
+msgstr "Geen geldige e-mailadressen gevonden."
+
+#: admin/class-ecs-admin-invite.php:368
+#: admin/class-ecs-admin-invite.php:395
+#: admin/class-ecs-admin-invite.php:425
+msgid "Invalid invite."
+msgstr "Ongeldige uitnodiging."
+
+#: admin/class-ecs-admin-invite.php:373
+#: admin/class-ecs-admin-invite.php:400
+#: admin/class-ecs-admin-invite.php:430
+#: includes/class-ecs-auth.php:155
+msgid "Invite not found."
+msgstr "Uitnodiging niet gevonden."
+
+#: admin/class-ecs-admin-invite.php:385
+msgid "Could not resend invite."
+msgstr "Kon uitnodiging niet opnieuw verzenden."
+
+#: admin/class-ecs-admin-invite.php:415
+msgid "Could not revoke invite."
+msgstr "Kon uitnodiging niet intrekken."
+
+#: admin/class-ecs-admin-invite.php:446
+msgid "Could not delete invite."
+msgstr "Kon uitnodiging niet verwijderen."
+
+#. translators: %s: comma-separated list of missing plugin names
+#: employer-credit-shop.php:101
+#, php-format
+msgid "Employer Credit Shop requires the following plugins: %s"
+msgstr "Employer Credit Shop vereist de volgende plugins: %s"
+
+#: includes/class-ecs-auth.php:94
+msgid "This invite link is not valid."
+msgstr "Deze uitnodigingslink is niet geldig."
+
+#: includes/class-ecs-auth.php:101
+msgid "This invite link is not valid for this shop."
+msgstr "Deze uitnodigingslink is niet geldig voor deze shop."
+
+#: includes/class-ecs-auth.php:108
+msgid "This invite has already been used and the order is completed."
+msgstr "Deze uitnodiging is al gebruikt en de bestelling is voltooid."
+
+#: includes/class-ecs-auth.php:115
+msgid "This shop is currently not available."
+msgstr "Deze shop is momenteel niet beschikbaar."
+
+#: includes/class-ecs-auth.php:144
+#: includes/class-ecs-auth.php:510
+msgid "Please enter a valid email address."
+msgstr "Voer een geldig e-mailadres in."
+
+#: includes/class-ecs-auth.php:160
+msgid "This email address does not match the invitation."
+msgstr "Dit e-mailadres komt niet overeen met de uitnodiging."
+
+#. translators: %d: number of seconds to wait
+#: includes/class-ecs-auth.php:174
+#, php-format
+msgid "Please wait %d seconds before requesting a new link."
+msgstr "Wacht %d seconden voordat je een nieuwe link aanvraagt."
+
+#: includes/class-ecs-auth.php:207
+msgid "We've sent you an email with a verification link. Check your inbox! This link can only be used once. If you need to log in again later, use the link in your original invite email."
+msgstr "We hebben je een e-mail met een verificatielink gestuurd. Check je inbox! Deze link kan maar één keer worden gebruikt. Wil je later opnieuw inloggen, gebruik dan de link uit je oorspronkelijke uitnodigingsmail."
+
+#: includes/class-ecs-auth.php:210
+msgid "Could not send the verification email. Please try again."
+msgstr "Kon de verificatiemail niet versturen. Probeer het opnieuw."
+
+#. translators: %s: employer name
+#: includes/class-ecs-auth.php:225
+#, php-format
+msgid "Verify your email — %s Shop"
+msgstr "Verifieer je e-mail — %s Shop"
+
+#. translators: %s: employer name
+#: includes/class-ecs-auth.php:235
+#, php-format
+msgid "Click the link to verify your email and enter the %s Shop."
+msgstr "Klik op de link om je e-mail te verifiëren en de %s Shop te bezoeken."
+
+#: includes/class-ecs-auth.php:256
+#: templates/auth-form.php:43
+msgid "Verify your email"
+msgstr "Verifieer je e-mail"
+
+#: includes/class-ecs-auth.php:259
+msgid "Click the button below to verify your email address and enter the shop."
+msgstr "Klik op de knop hieronder om je e-mailadres te verifiëren en naar de shop te gaan."
+
+#: includes/class-ecs-auth.php:266
+msgid "Verify & Enter Shop"
+msgstr "Verifiëren & naar de shop"
+
+#. translators: %d: number of minutes the link is valid
+#: includes/class-ecs-auth.php:271
+#, php-format
+msgid "This link expires in %d minutes."
+msgstr "Deze link verloopt over %d minuten."
+
+#. translators: %s: recipient email address
+#: includes/class-ecs-auth.php:278
+#, php-format
+msgid "This email was sent to %s."
+msgstr "Deze e-mail is verzonden naar %s."
+
+#: includes/class-ecs-auth.php:325
+msgid "This verification link is not valid. Use the link from the original invite mail to request a new one."
+msgstr "Deze verificatielink is niet geldig. Gebruik de link uit de originele uitnodigingsmail om een nieuwe aan te vragen."
+
+#: includes/class-ecs-auth.php:324
+msgid "This verification link is not valid for this shop."
+msgstr "Deze verificatielink is niet geldig voor deze shop."
+
+#: includes/class-ecs-auth.php:366
+msgid "This verification link has already been used. Use the link from the original invite mail to request a new one."
+msgstr "Deze verificatielink is al gebruikt. Gebruik de link uit de originele uitnodigingsmail om een nieuwe aan te vragen."
+
+#: includes/class-ecs-auth.php:331
+msgid "This verification link has expired. Please request a new one."
+msgstr "Deze verificatielink is verlopen. Vraag een nieuwe aan."
+
+#: includes/class-ecs-auth.php:508
+msgid "Sending…"
+msgstr "Verzenden…"
+
+#: includes/class-ecs-auth.php:509
+#: templates/auth-form.php:56
+msgid "Verify Email"
+msgstr "E-mail verifiëren"
+
+#: includes/class-ecs-cart-drawer.php:105
+msgid "Your cart is empty. Add products from the shop."
+msgstr "Je winkelwagen is leeg. Voeg producten toe vanuit de shop."
+
+#: includes/class-ecs-cart-drawer.php:111
+msgid "In your cart"
+msgstr "In je winkelwagen"
+
+#: includes/class-ecs-cart-drawer.php:128
+msgid "Remove"
+msgstr "Verwijderen"
+
+#. translators: %d: number of credits
+#: includes/class-ecs-cart-drawer.php:139
+#: includes/class-ecs-cart-drawer.php:161
+#: includes/class-ecs-order-received.php:115
+#: includes/class-ecs-security.php:380
+#: includes/class-ecs-security.php:388
+#: includes/class-ecs-token-display.php:131
+#: includes/class-ecs-token-display.php:248
+#: includes/class-ecs-token-display.php:394
+#: templates/cart-drawer.php:57
+#, php-format
+msgid "%d credit"
+msgid_plural "%d credits"
+msgstr[0] "%d credit"
+msgstr[1] "%d credits"
+
+#: includes/class-ecs-cart-drawer.php:154
+msgid "Donate your remainder"
+msgstr "Doneer je restant"
+
+#: includes/class-ecs-cart-drawer.php:155
+msgid "Every credit gets used"
+msgstr "Elke credit wordt gebruikt"
+
+#: includes/class-ecs-cart-drawer.php:164
+msgid "You have "
+msgstr "Je hebt nog "
+
+#: includes/class-ecs-cart-drawer.php:166
+msgid " left after this cart. Donate it to charity — nothing goes to waste."
+msgstr " over na deze winkelwagen. Doneer het aan een goed doel — niets gaat verloren."
+
+#: includes/class-ecs-cart-drawer.php:171
+msgid "Choose a charity"
+msgstr "Kies een goed doel"
+
+#: includes/class-ecs-cart-drawer.php:185
+#, php-format
+msgid "Donate %d credit to charity"
+msgid_plural "Donate %d credits to charity"
+msgstr[0] "Doneer %d credit aan een goed doel"
+msgstr[1] "Doneer %d credits aan een goed doel"
+
+#: includes/class-ecs-checkout-delivery.php:54
+msgid "Almost there!"
+msgstr "Bijna klaar!"
+
+#: includes/class-ecs-checkout-delivery.php:55
+msgid "Just a few details and your gift is on its way."
+msgstr "Nog een paar gegevens en je cadeau is onderweg."
+
+#: includes/class-ecs-checkout-delivery.php:62
+msgid "Back to shop"
+msgstr "Terug naar de shop"
+
+#: includes/class-ecs-checkout-delivery.php:124
+msgid "Choose delivery method"
+msgstr "Kies een bezorgmethode"
+
+#: includes/class-ecs-checkout-delivery.php:127
+#: includes/class-ecs-checkout-delivery.php:194
+msgid "Make a choice"
+msgstr "Maak een keuze"
+
+#: includes/class-ecs-checkout-delivery.php:128
+#: includes/class-ecs-checkout-delivery.php:273
+#: includes/class-ecs-shop-fields.php:225
+#: templates/pdf/pdf-order-slip.php:66
+msgid "Home delivery"
+msgstr "Thuisbezorging"
+
+#: includes/class-ecs-checkout-delivery.php:129
+#: includes/class-ecs-checkout-delivery.php:274
+#: includes/class-ecs-shop-fields.php:226
+msgid "Pickup at location"
+msgstr "Afhalen op locatie"
+
+#: includes/class-ecs-checkout-delivery.php:182
+#: includes/class-ecs-checkout-delivery.php:278
+msgid "Pickup location"
+msgstr "Afhaallocatie"
+
+#: includes/class-ecs-checkout-delivery.php:192
+msgid "Select a location"
+msgstr "Kies een locatie"
+
+#: includes/class-ecs-checkout-delivery.php:215
+msgid "Please choose a delivery method."
+msgstr "Kies een bezorgmethode."
+
+#: includes/class-ecs-checkout-delivery.php:221
+msgid "Address details are required for home delivery."
+msgstr "Adresgegevens zijn verplicht voor thuisbezorging."
+
+#: includes/class-ecs-checkout-delivery.php:228
+#: includes/class-ecs-checkout-delivery.php:234
+msgid "Please select a pickup location."
+msgstr "Selecteer een afhaallocatie."
+
+#: includes/class-ecs-checkout-delivery.php:275
+#: includes/class-ecs-checkout-delivery.php:291
+msgid "Delivery method"
+msgstr "Bezorgmethode"
+
+#: includes/class-ecs-checkout-delivery.php:292
+msgid "Choose how you'd like your order shipped."
+msgstr "Kies hoe je je bestelling wilt ontvangen."
+
+#. translators: %d: number of remaining tokens
+#: includes/class-ecs-checkout-validation.php:121
+#, php-format
+msgid "You still have %d credit remaining. Please add more products or donate the remainder to charity."
+msgid_plural "You still have %d credits remaining. Please add more products or donate the remainder to charity."
+msgstr[0] "Je hebt nog %d credit over. Voeg extra producten toe of doneer het restant aan een goed doel."
+msgstr[1] "Je hebt nog %d credits over. Voeg extra producten toe of doneer het restant aan een goed doel."
+
+#. translators: %d: number of tokens over budget
+#: includes/class-ecs-checkout-validation.php:132
+#: includes/class-ecs-checkout-validation.php:160
+#, php-format
+msgid "Your cart exceeds your credit balance by %d credit. Please remove some items."
+msgid_plural "Your cart exceeds your credit balance by %d credits. Please remove some items."
+msgstr[0] "Je winkelwagen overschrijdt je saldo met %d credit. Verwijder een aantal producten."
+msgstr[1] "Je winkelwagen overschrijdt je saldo met %d credits. Verwijder een aantal producten."
+
+#: includes/class-ecs-checkout-validation.php:179
+msgid "Not logged in."
+msgstr "Niet ingelogd."
+
+#: includes/class-ecs-checkout-validation.php:184
+msgid "No remainder to donate."
+msgstr "Geen restant om te doneren."
+
+#: includes/class-ecs-checkout-validation.php:189
+msgid "No charity product is configured for this shop."
+msgstr "Er is geen goede-doelproduct ingesteld voor deze shop."
+
+#: includes/class-ecs-checkout-validation.php:209
+msgid "Charity product has an invalid price."
+msgstr "Het goede-doelproduct heeft een ongeldige prijs."
+
+#: includes/class-ecs-checkout-validation.php:214
+msgid "Cannot calculate charity quantity."
+msgstr "Kan geen aantal voor het goede doel berekenen."
+
+#. translators: %d: number of tokens donated
+#: includes/class-ecs-checkout-validation.php:233
+#, php-format
+msgid "%d credits donated to charity."
+msgstr "%d credits gedoneerd aan een goed doel."
+
+#: includes/class-ecs-checkout-validation.php:238
+msgid "Could not add charity product to cart."
+msgstr "Kon het goede-doelproduct niet aan de winkelwagen toevoegen."
+
+#: includes/class-ecs-install.php:71
+msgid "Credit Shopper"
+msgstr "Credit Shopper"
+
+#. translators: %s: invalid email address
+#: includes/class-ecs-invite.php:57
+#, php-format
+msgid "Invalid email: %s"
+msgstr "Ongeldig e-mailadres: %s"
+
+#. translators: %s: email address
+#: includes/class-ecs-invite.php:88
+#, php-format
+msgid "Could not create invite for %s."
+msgstr "Kon geen uitnodiging aanmaken voor %s."
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:125
+#, php-format
+msgid "You are invited to the %s Shop"
+msgstr "Je bent uitgenodigd voor de %s Shop"
+
+#. translators: 1: employer name, 2: token balance
+#: includes/class-ecs-invite.php:135
+#, php-format
+msgid "You have been invited to the %1$s Shop! You have %2$d credits to spend."
+msgstr "Je bent uitgenodigd voor de %1$s Shop! Je hebt %2$d credits om uit te geven."
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:159
+#, php-format
+msgid "You have been invited to the %s Shop!"
+msgstr "Je bent uitgenodigd voor de %s Shop!"
+
+#: includes/class-ecs-invite.php:165
+msgid "Your balance"
+msgstr "Jouw saldo"
+
+#: includes/class-ecs-invite.php:166
+#: includes/class-ecs-token-display.php:258
+#: includes/class-ecs-token-display.php:473
+#: templates/single-shop.php:193
+msgid "credits"
+msgstr "credits"
+
+#: includes/class-ecs-invite.php:173
+msgid "Open your shop"
+msgstr "Open je shop"
+
+#: includes/class-ecs-invite.php:176
+msgid "This link is personal and can only be used by you."
+msgstr "Deze link is persoonlijk en kan alleen door jou worden gebruikt."
+
+#: includes/class-ecs-invite.php:218
+msgid "Donated to charity"
+msgstr "Gedoneerd aan goed doel"
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:228
+#, php-format
+msgid "Your %s order is confirmed"
+msgstr "Je %s-bestelling is bevestigd"
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:229
+msgid "Your order is confirmed"
+msgstr "Je bestelling is bevestigd"
+
+#: includes/class-ecs-invite.php:235
+msgid "Thanks for your order — it is on its way!"
+msgstr "Bedankt voor je bestelling — hij is onderweg!"
+
+#: includes/class-ecs-invite.php:248
+msgid "Thank you for your order!"
+msgstr "Bedankt voor je bestelling!"
+
+#: includes/class-ecs-invite.php:255
+msgid "Your order has been received and is being prepared. You will hear from us when it is ready."
+msgstr "Je bestelling is ontvangen en wordt klaargemaakt. Zodra hij klaar is, hoor je van ons."
+
+#: includes/class-ecs-invite.php:258
+msgid "Your items"
+msgstr "Jouw producten"
+
+#: includes/class-ecs-invite.php:268
+msgid "Questions? Just reply to this email."
+msgstr "Vragen? Beantwoord deze e-mail gewoon."
+
+#. translators: %s: first name
+#: includes/class-ecs-order-received.php:83
+#, php-format
+msgid "Thank you, %s —"
+msgstr "Bedankt, %s —"
+
+#: includes/class-ecs-order-received.php:87
+msgid "Thank you!"
+msgstr "Bedankt!"
+
+#: includes/class-ecs-order-received.php:91
+msgid "your gifts will come your way as soon as possible!"
+msgstr "je kado’s komen zo snel mogelijk jouw kant op!"
+
+#: includes/class-ecs-order-received.php:97
+msgid "We've sent a confirmation to "
+msgstr "We hebben een bevestiging gestuurd naar "
+
+#: includes/class-ecs-order-received.php:105
+msgid "Order"
+msgstr "Bestelling"
+
+#: includes/class-ecs-order-received.php:109
+msgid "Date"
+msgstr "Datum"
+
+#: includes/class-ecs-order-received.php:142
+msgid "Pickup location:"
+msgstr "Afhaallocatie:"
+
+#: includes/class-ecs-order-received.php:159
+msgid "You can now close this page."
+msgstr "Je kunt deze pagina nu sluiten."
+
+#: includes/class-ecs-payment-gateway.php:15
+#: includes/class-ecs-payment-gateway.php:20
+#: includes/class-ecs-shop-fields.php:155
+#: templates/cart-drawer.php:30
+msgid "Credit Balance"
+msgstr "Credit-saldo"
+
+#: includes/class-ecs-payment-gateway.php:16
+msgid "Pay using employer-provided credit balance."
+msgstr "Betaal met het credit-saldo van je werkgever."
+
+#: includes/class-ecs-payment-gateway.php:21
+msgid "Your order will be paid with your available credit balance."
+msgstr "Je bestelling wordt betaald met je beschikbare credit-saldo."
+
+#: includes/class-ecs-payment-gateway.php:68
+msgid "Your invite is no longer active."
+msgstr "Je uitnodiging is niet langer actief."
+
+#: includes/class-ecs-payment-gateway.php:77
+msgid "Your order exceeds your credit balance."
+msgstr "Je bestelling overschrijdt je credit-saldo."
+
+#. translators: 1: number of credits, 2: employer name
+#: includes/class-ecs-payment-gateway.php:95
+#, php-format
+msgid "Paid with %1$d credits from %2$s shop."
+msgstr "Betaald met %1$d credits uit de %2$s-shop."
+
+#: includes/class-ecs-security.php:162
+msgid "Your order has already been placed. Thank you for shopping!"
+msgstr "Je bestelling is al geplaatst. Bedankt voor het winkelen!"
+
+#: includes/class-ecs-security.php:190
+msgid "This shop is currently closed."
+msgstr "Deze shop is momenteel gesloten."
+
+#: includes/class-ecs-security.php:219
+msgid "This product is not available in your shop."
+msgstr "Dit product is niet beschikbaar in jouw shop."
+
+#: includes/class-ecs-security.php:242
+msgid "An item was removed from your cart because it is no longer available in your shop."
+msgstr "Een product is uit je winkelwagen verwijderd omdat het niet meer beschikbaar is in jouw shop."
+
+#: includes/class-ecs-security.php:261
+msgid "Your order has already been placed. You cannot place another order."
+msgstr "Je bestelling is al geplaatst. Je kunt geen nieuwe bestelling plaatsen."
+
+#. translators: %s: shop name
+#: includes/class-ecs-security.php:319
+#, php-format
+msgid "Back to %s Shop"
+msgstr "Terug naar %s Shop"
+
+#: includes/class-ecs-security.php:407
+msgid "Credit Shop:"
+msgstr "Credit Shop:"
+
+#: includes/class-ecs-security.php:418
+#: includes/class-ecs-security.php:422
+#: includes/class-ecs-shop-fields.php:93
+msgid "Shop"
+msgstr "Shop"
+
+#: includes/class-ecs-security.php:470
+#: includes/class-ecs-token-display.php:472
+msgid "credit"
+msgid_plural "credits"
+msgstr[0] "credit"
+msgstr[1] "credits"
+
+#: includes/class-ecs-shop-fields.php:92
+msgid "Shops"
+msgstr "Shops"
+
+#: includes/class-ecs-shop-fields.php:94
+msgid "Add New"
+msgstr "Nieuwe toevoegen"
+
+#: includes/class-ecs-shop-fields.php:95
+msgid "Add New Shop"
+msgstr "Nieuwe shop toevoegen"
+
+#: includes/class-ecs-shop-fields.php:96
+msgid "Edit Shop"
+msgstr "Shop bewerken"
+
+#: includes/class-ecs-shop-fields.php:97
+msgid "New Shop"
+msgstr "Nieuwe shop"
+
+#: includes/class-ecs-shop-fields.php:98
+msgid "View Shop"
+msgstr "Shop bekijken"
+
+#: includes/class-ecs-shop-fields.php:99
+msgid "Search Shops"
+msgstr "Shops doorzoeken"
+
+#: includes/class-ecs-shop-fields.php:100
+msgid "No shops found"
+msgstr "Geen shops gevonden"
+
+#: includes/class-ecs-shop-fields.php:101
+msgid "No shops found in trash"
+msgstr "Geen shops gevonden in de prullenbak"
+
+#: includes/class-ecs-shop-fields.php:102
+msgid "Credit Shops"
+msgstr "Credit Shops"
+
+#: includes/class-ecs-shop-fields.php:139
+msgid "Shop Settings"
+msgstr "Shop-instellingen"
+
+#: includes/class-ecs-shop-fields.php:145
+msgid "Employer Name"
+msgstr "Naam werkgever"
+
+#: includes/class-ecs-shop-fields.php:149
+msgid "The employer's display name shown to employees."
+msgstr "De weergavenaam van de werkgever die medewerkers te zien krijgen."
+
+#: includes/class-ecs-shop-fields.php:162
+msgid "Number of credits each employee receives. 3 credits = €1."
+msgstr "Aantal credits dat elke medewerker ontvangt. 3 credits = €1."
+
+#: includes/class-ecs-shop-fields.php:168
+msgid "Shop Products"
+msgstr "Producten in deze shop"
+
+#: includes/class-ecs-shop-fields.php:176
+msgid "Select the products available in this shop. Only products priced at or below the shop's credit balance are listed."
+msgstr "Selecteer de producten die in deze shop beschikbaar zijn. Alleen producten met een prijs gelijk aan of lager dan het credit-saldo van de shop worden getoond."
+
+#: includes/class-ecs-shop-fields.php:182
+msgid "Shop Description"
+msgstr "Shop-omschrijving"
+
+#: includes/class-ecs-shop-fields.php:188
+msgid "Optional welcome text shown to employees."
+msgstr "Optionele welkomsttekst voor medewerkers."
+
+#: includes/class-ecs-shop-fields.php:194
+msgid "Employer Logo"
+msgstr "Logo werkgever"
+
+#: includes/class-ecs-shop-fields.php:200
+msgid "Displayed in the shop header and invite emails."
+msgstr "Wordt getoond in de shop-header en in uitnodigingsmails."
+
+#: includes/class-ecs-shop-fields.php:206
+msgid "Charity Products"
+msgstr "Goede-doelproducten"
+
+#: includes/class-ecs-shop-fields.php:214
+msgid "Optional products used to donate remaining credits. If more than one is added, employees choose which charity receives the donation."
+msgstr "Optionele producten om resterende credits mee te doneren. Bij meerdere opties kiest de medewerker welk goed doel de donatie ontvangt."
+
+#: includes/class-ecs-shop-fields.php:220
+msgid "Delivery Options"
+msgstr "Bezorgopties"
+
+#: includes/class-ecs-shop-fields.php:231
+msgid "Select which delivery methods are available for this shop."
+msgstr "Selecteer welke bezorgmethodes beschikbaar zijn voor deze shop."
+
+#: includes/class-ecs-shop-fields.php:237
+msgid "Pickup Locations"
+msgstr "Afhaallocaties"
+
+#: includes/class-ecs-shop-fields.php:251
+msgid "Add Location"
+msgstr "Locatie toevoegen"
+
+#: includes/class-ecs-shop-fields.php:255
+msgid "Location"
+msgstr "Locatie"
+
+#: includes/class-ecs-shop-fields.php:260
+msgid "Add pickup locations employees can choose from at checkout."
+msgstr "Voeg afhaallocaties toe waaruit medewerkers bij het afrekenen kunnen kiezen."
+
+#: includes/class-ecs-shop-fields.php:335
+msgid "Shop Schedule"
+msgstr "Shop-planning"
+
+#: includes/class-ecs-shop-fields.php:352
+msgid "Live"
+msgstr "Live"
+
+#: includes/class-ecs-shop-fields.php:353
+msgid "Not live"
+msgstr "Niet live"
+
+#: includes/class-ecs-shop-fields.php:366
+msgid "Go live on"
+msgstr "Live vanaf"
+
+#: includes/class-ecs-shop-fields.php:370
+msgid "Go offline after"
+msgstr "Offline na"
+
+#: includes/class-ecs-shop-fields.php:378
+msgid "Shop is live from \"go live\" through the end of \"go offline\" day. Leave \"go offline\" empty to run indefinitely."
+msgstr "De shop is live vanaf \"Live vanaf\" tot en met het einde van de dag \"Offline na\". Laat \"Offline na\" leeg om de shop doorlopend open te houden."
+
+#. translators: 1: remaining tokens, 2: total tokens
+#: includes/class-ecs-shop-layout.php:151
+#: templates/single-shop.php:84
+#, php-format
+msgid "%1$d / %2$d credits remaining"
+msgstr "%1$d / %2$d credits over"
+
+#. translators: 1: min tokens, 2: max tokens
+#: includes/class-ecs-token-display.php:169
+#, php-format
+msgid "%1$d–%2$d credits"
+msgstr "%1$d–%2$d credits"
+
+#: includes/class-ecs-token-display.php:406
+#: includes/class-ecs-token-display.php:465
+msgid "Add to Cart"
+msgstr "In winkelwagen"
+
+#: includes/class-ecs-token-display.php:410
+msgid "Out of stock"
+msgstr "Niet op voorraad"
+
+#: includes/class-ecs-token-display.php:462
+msgid "Loading…"
+msgstr "Laden…"
+
+#: includes/class-ecs-token-display.php:463
+msgid "Adding…"
+msgstr "Toevoegen…"
+
+#: includes/class-ecs-token-display.php:464
+msgid "Added!"
+msgstr "Toegevoegd!"
+
+#: includes/class-ecs-token-display.php:466
+msgid "credits remaining"
+msgstr "credits over"
+
+#: includes/class-ecs-token-display.php:467
+msgid "spent"
+msgstr "besteed"
+
+#: includes/class-ecs-token-display.php:468
+msgid "No products match your filters."
+msgstr "Geen producten gevonden met deze filters."
+
+#: includes/class-ecs-token-display.php:469
+#: templates/single-shop.php:171
+#: templates/single-shop.php:219
+msgid "All Products"
+msgstr "Alle producten"
+
+#: includes/class-ecs-token-display.php:470
+msgid "item"
+msgstr "artikel"
+
+#: includes/class-ecs-token-display.php:471
+msgid "items"
+msgstr "artikelen"
+
+#: includes/class-ecs-token-display.php:474
+msgid "Donating…"
+msgstr "Doneren…"
+
+#: includes/class-ecs-token-display.php:475
+msgid "Donate to charity"
+msgstr "Doneer aan goed doel"
+
+#: templates/auth-form.php:44
+msgid "Enter the email address your invitation was sent to."
+msgstr "Voer het e-mailadres in waarnaar je uitnodiging is verstuurd."
+
+#: templates/auth-form.php:49
+msgid "Email address"
+msgstr "E-mailadres"
+
+#: templates/auth-form.php:66
+msgid "Check your email"
+msgstr "Check je e-mail"
+
+#: includes/class-ecs-auth.php:514
+#: templates/auth-form.php:69
+msgid "Request a new link"
+msgstr "Nieuwe link aanvragen"
+
+#: templates/auth-form.php:78
+msgid "This shop requires an invitation. Please use the link from your invite email."
+msgstr "Deze shop is alleen toegankelijk met een uitnodiging. Gebruik de link uit je uitnodigingsmail."
+
+#: templates/cart-drawer.php:14
+msgid "Shopping cart"
+msgstr "Winkelwagen"
+
+#: templates/cart-drawer.php:20
+msgid "Your Cart"
+msgstr "Je winkelwagen"
+
+#: templates/cart-drawer.php:22
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d artikel"
+msgstr[1] "%d artikelen"
+
+#: templates/cart-drawer.php:25
+msgid "Close cart"
+msgstr "Winkelwagen sluiten"
+
+#: templates/cart-drawer.php:34
+msgid "remaining"
+msgstr "over"
+
+#: templates/cart-drawer.php:37
+msgid "of"
+msgstr "van"
+
+#: templates/cart-drawer.php:39
+msgid "total"
+msgstr "totaal"
+
+#: templates/cart-drawer.php:62
+msgid "Proceed to Checkout"
+msgstr "Doorgaan naar afrekenen"
+
+#: templates/cart-drawer.php:66
+msgid "← Continue shopping"
+msgstr "← Verder winkelen"
+
+msgid "Your cart"
+msgstr "Je winkelwagen"
+
+msgid "Your cart is empty. Add products from above."
+msgstr "Je winkelwagen is leeg. Voeg hierboven producten toe."
+
+msgid "Cart total"
+msgstr "Totaal winkelwagen"
+
+msgid "Remaining"
+msgstr "Over"
+
+msgid "Your balance is fully allocated"
+msgstr "Je saldo is volledig besteed"
+
+msgid "Proceed to checkout"
+msgstr "Doorgaan naar afrekenen"
+
+#, php-format
+msgid "You have %d credit left to spend before you can checkout."
+msgid_plural "You have %d credits left to spend before you can checkout."
+msgstr[0] "Je hebt nog %d credit te besteden voordat je kunt afrekenen."
+msgstr[1] "Je hebt nog %d credits te besteden voordat je kunt afrekenen."
+
+#. translators: %d: number of tokens to donate
+#, php-format
+msgid "Donate %d credits to charity"
+msgstr "Doneer %d credits aan een goed doel"
+
+#, php-format
+msgid "You are %d credit over budget. Remove some items."
+msgid_plural "You are %d credits over budget. Remove some items."
+msgstr[0] "Je zit %d credit boven je budget. Verwijder een paar producten."
+msgstr[1] "Je zit %d credits boven je budget. Verwijder een paar producten."
+
+#: templates/pdf/pdf-order-slip.php:37
+msgid "No orders to print."
+msgstr "Geen bestellingen om te printen."
+
+#: templates/pdf/pdf-order-slip.php:50
+#, php-format
+msgid "Order #%s"
+msgstr "Bestelling #%s"
+
+#: templates/pdf/pdf-order-slip.php:56
+msgid "Recipient"
+msgstr "Ontvanger"
+
+#: templates/pdf/pdf-order-slip.php:63
+msgid "Delivery"
+msgstr "Bezorging"
+
+#: templates/pdf/pdf-order-slip.php:69
+msgid "Pickup at"
+msgstr "Afhalen bij"
+
+#: templates/pdf/pdf-order-slip.php:82
+#: templates/pdf/pdf-picking-slip.php:49
+msgid "Product"
+msgstr "Product"
+
+#: templates/pdf/pdf-order-slip.php:86
+#: templates/pdf/pdf-picking-slip.php:53
+msgid "Qty"
+msgstr "Aantal"
+
+#: templates/pdf/pdf-picking-slip.php:35
+msgid "Picking slip"
+msgstr "Picklijst"
+
+#: templates/pdf/pdf-picking-slip.php:39
+#, php-format
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] "%d bestelling"
+msgstr[1] "%d bestellingen"
+
+#: templates/pdf/pdf-picking-slip.php:40
+#, php-format
+msgid "%d unit"
+msgid_plural "%d units"
+msgstr[0] "%d stuk"
+msgstr[1] "%d stuks"
+
+#: templates/pdf/pdf-picking-slip.php:44
+msgid "No items to pick yet."
+msgstr "Nog geen producten om te picken."
+
+#: templates/pdf/pdf-order-slip.php:83
+#: templates/pdf/pdf-picking-slip.php:50
+msgid "SKU"
+msgstr "SKU"
+
+#. translators: %s: employer name
+#: templates/single-shop.php:101
+#, php-format
+msgid "Welcome to the %s Shop!"
+msgstr "Welkom in de %s Shop!"
+
+#. translators: %d: number of tokens
+#: templates/single-shop.php:113
+#, php-format
+msgid "You have %d credits to spend on anything you like. Browse the selection below, add items to your cart, and check out when you're ready. Happy shopping!"
+msgstr "Je hebt %d credits om naar wens te besteden. Bekijk het aanbod hieronder, voeg producten toe aan je winkelwagen en reken af wanneer je klaar bent. Veel plezier!"
+
+#: templates/single-shop.php:131
+msgid "Your Credit Balance"
+msgstr "Jouw credit-saldo"
+
+#. translators: %d: tokens spent
+#: templates/single-shop.php:138
+#, php-format
+msgid "%d spent"
+msgstr "%d besteed"
+
+#: templates/single-shop.php:152
+msgid "In Cart"
+msgstr "In winkelwagen"
+
+#: templates/single-shop.php:156
+msgid "Left"
+msgstr "Over"
+
+#: templates/single-shop.php:166
+msgid "Categories"
+msgstr "Categorieën"
+
+#: templates/single-shop.php:191
+msgid "Max Price"
+msgstr "Maximumprijs"
+
+#: templates/single-shop.php:208
+msgid "Clear All"
+msgstr "Alles wissen"
+
+#: templates/single-shop.php:209
+msgid "Apply"
+msgstr "Toepassen"
+
+#: includes/class-ecs-shop-fields.php:81
+msgid "Add all visible"
+msgstr "Alles toevoegen"
+
+#: includes/class-ecs-shop-fields.php:294
+msgid "Supplier info"
+msgstr "Leveranciersgegevens"
+
+#: includes/class-ecs-shop-fields.php:298
+#: templates/pdf/pdf-order-slip.php:84
+#: templates/pdf/pdf-picking-slip.php:51
+msgid "Supplier"
+msgstr "Leverancier"
+
+#: includes/class-ecs-shop-fields.php:301
+msgid "Supplier name. Shown on picking slip and order slip PDFs."
+msgstr "Naam van de leverancier. Wordt getoond op de picklijst- en pakbon-PDF's."
+
+#: includes/class-ecs-shop-fields.php:305
+msgid "Supplier number"
+msgstr "Leveranciersnummer"
+
+#: includes/class-ecs-shop-fields.php:308
+msgid "Reference number used by the supplier. Shown on PDFs next to the supplier name."
+msgstr "Referentienummer dat de leverancier gebruikt. Wordt op de PDF's naast de naam van de leverancier getoond."
+
+#: templates/pdf/pdf-order-slip.php:85
+#: templates/pdf/pdf-picking-slip.php:52
+msgid "Supplier #"
+msgstr "Leverancier #"
+
+#. translators: %d: seconds remaining until a new link can be requested
+#: includes/class-ecs-auth.php:513
+#, php-format
+msgid "Request a new link in %d s"
+msgstr "Nieuwe link aanvragen over %d s"
+
+#: templates/shop-blocked.php:16
+msgid "Nothing to see here."
+msgstr "Hier is niets te zien."
+
+#: templates/shop-blocked.php:17
+msgid "This page isn't publicly available."
+msgstr "Deze pagina is niet openbaar toegankelijk."
+
+#: templates/shop-blocked.php:19
+msgid "Back to home"
+msgstr "Terug naar home"
+
+# --- Added in 1.3.0 — 1.5.0 ---
+
+#: admin/class-ecs-admin-invite.php
+msgid "Reset this employee back to invited? This <strong>regenerates their invite link</strong> and clears their order link. If the order still exists and is not cancelled, it will be cancelled."
+msgstr "Deze medewerker terugzetten naar 'uitgenodigd'? Hierdoor wordt <strong>de uitnodigingslink vernieuwd</strong> en de koppeling met zijn bestelling losgemaakt. Als de bestelling nog bestaat en niet geannuleerd is, wordt deze geannuleerd."
+
+#: admin/class-ecs-admin-invite.php
+msgid "Invite reset. The employee can now choose again."
+msgstr "Uitnodiging gereset. De medewerker kan opnieuw kiezen."
+
+#: admin/class-ecs-admin-invite.php
+msgid "Reset"
+msgstr "Reset"
+
+#: admin/class-ecs-admin-invite.php
+msgid "Could not reset invite."
+msgstr "Kon de uitnodiging niet resetten."
+
+#: admin/class-ecs-admin-exports.php
+msgid "Download order overview (PDF)"
+msgstr "Download besteloverzicht (PDF)"
+
+#: admin/class-ecs-admin-exports.php
+msgid "Pickup"
+msgstr "Afhalen"
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Order overview"
+msgstr "Besteloverzicht"
+
+#: templates/pdf/pdf-order-overview.php
+msgid "No orders yet."
+msgstr "Nog geen bestellingen."
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Customer"
+msgstr "Klant"
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Items"
+msgstr "Artikelen"
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Totals"
+msgstr "Totalen"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Remove all"
+msgstr "Alles verwijderen"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Save balance"
+msgstr "Saldo opslaan"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Saved — products list refreshed."
+msgstr "Opgeslagen — productenlijst ververst."
+
+#: includes/class-ecs-shop-fields.php
+msgid "Click after changing the balance to refresh the budget filter on the products picker"
+msgstr "Klik na het wijzigen van het saldo om het budgetfilter op de productenkiezer te verversen"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Could not save balance."
+msgstr "Kon het saldo niet opslaan."
+
+#: includes/class-ecs-invite.php
+msgid "Cancelled because the credit-shop invite was reset."
+msgstr "Geannuleerd omdat de credit-shop-uitnodiging is gereset."
+
+# --- Added in 1.6.0 ---
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Close shop"
+msgstr "Shop sluiten"
+
+#. translators: %s: date the shop was closed
+#: admin/class-ecs-admin-close-shop.php
+msgid "This shop was closed on %s."
+msgstr "Deze shop is gesloten op %s."
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "No new shoppers can enter. Existing orders are preserved."
+msgstr "Nieuwe deelnemers kunnen niet meer inloggen. Bestaande bestellingen blijven behouden."
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Closing deletes credit-shopper accounts linked to this shop. Orders are kept for administrative purposes. This cannot be undone."
+msgstr "Bij het sluiten worden credit-shopper-accounts die aan deze shop gekoppeld zijn verwijderd. Bestellingen blijven behouden voor administratieve doeleinden. Dit kan niet ongedaan worden gemaakt."
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Closing this shop will <strong>permanently delete all credit-shopper accounts</strong> linked to it and move the shop to trash. Orders are kept for administrative purposes. <strong>This cannot be undone.</strong>"
+msgstr "Door deze shop te sluiten worden <strong>alle gekoppelde credit-shopper-accounts permanent verwijderd</strong> en gaat de shop naar de prullenbak. Bestellingen blijven behouden voor administratieve doeleinden. <strong>Dit kan niet ongedaan worden gemaakt.</strong>"
+
+#. translators: %s: shop name the admin must type to confirm
+#: admin/class-ecs-admin-close-shop.php
+msgid "To confirm, type the shop name exactly: %s"
+msgstr "Typ ter bevestiging exact de shopnaam: %s"
+
+#. translators: 1: shop name, 2: number of WP users deleted, 3: number of WP users unlinked
+#: admin/class-ecs-admin-close-shop.php
+msgid "Shop \"%1$s\" closed and moved to trash. %2$d account(s) deleted, %3$d unlinked."
+msgstr "Shop \"%1$s\" gesloten en naar de prullenbak verplaatst. %2$d account(s) verwijderd, %3$d losgekoppeld."
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Could not close shop."
+msgstr "Kon de shop niet sluiten."
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "This shop is already closed."
+msgstr "Deze shop is al gesloten."
+
+# --- Added in 1.7.0 (admin modal) ---
+
+#: admin/class-ecs-admin-invite.php
+msgid "Reset invite"
+msgstr "Uitnodiging resetten"
+
+#: admin/class-ecs-admin-close-shop.php
+#: admin/class-ecs-admin-invite.php
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: admin/class-ecs-admin-invite.php
+msgid "Also send a new invite email"
+msgstr "Stuur ook een nieuwe uitnodigingsmail"
+
+# --- Added in 1.8.0 (PDF tweaks) ---
+
+#: templates/pdf/pdf-picking-slip.php
+msgid "Donations"
+msgstr "Donaties"
+
+# --- Added in 1.10.0 (storefront colour palette) ---
+
+#: includes/class-ecs-shop-fields.php
+msgid "Primary Color"
+msgstr "Primaire kleur"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Brand colour for buttons, balance, gradients and accents across the shop, cart, checkout and order pages. Lighter and darker shades are derived automatically. Leave as the default amber to keep the standard look."
+msgstr "Merkkleur voor knoppen, saldo, kleurverlopen en accenten in de shop, winkelwagen, op de afrekenpagina en de bestelpagina's. Lichtere en donkere tinten worden automatisch afgeleid. Laat de standaardkleur amber staan om de standaardweergave te behouden."
+
+# --- Added in 1.10.1 (multi-shop cart isolation + admin schedule column) ---
+
+#: includes/class-ecs-security.php
+msgid "You already have items from another shop in your cart. Empty it before adding products from this shop."
+msgstr "Je hebt al items uit een andere shop in je winkelwagen. Leeg deze eerst voordat je producten uit deze shop toevoegt."
+
+#: includes/class-ecs-security.php
+msgid "This product is not available in your shop."
+msgstr "Dit product is niet beschikbaar in jouw shop."
+
+#: includes/class-ecs-security.php
+msgid "An item was removed from your cart because it is no longer available in your shop."
+msgstr "Een product is uit je winkelwagen verwijderd omdat het niet meer beschikbaar is in jouw shop."
+
+#: includes/class-ecs-shop-fields.php
+msgid "Schedule"
+msgstr "Planning"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Closed"
+msgstr "Gesloten"
+
+#: includes/class-ecs-shop-fields.php
+msgid "No schedule"
+msgstr "Geen planning"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Scheduled"
+msgstr "Gepland"
+
+#: includes/class-ecs-shop-fields.php
+msgid "Ended"
+msgstr "Beëindigd"
+
+#: includes/class-ecs-shop-fields.php
+#, php-format
+msgid "from %s"
+msgstr "vanaf %s"
+
+#: includes/class-ecs-shop-fields.php
+#, php-format
+msgid "until %s"
+msgstr "tot %s"
+
+#: includes/class-ecs-shop-fields.php
+msgid "ongoing"
+msgstr "doorlopend"
+
+# --- Added in 1.11.0 (product sorting) ---
+
+#: templates/single-shop.php
+msgid "Sort by"
+msgstr "Sorteren op"
+
+#: templates/single-shop.php
+msgid "Name: A → Z"
+msgstr "Naam: A → Z"
+
+#: templates/single-shop.php
+msgid "Name: Z → A"
+msgstr "Naam: Z → A"
+
+#: templates/single-shop.php
+msgid "Price: low to high"
+msgstr "Prijs: laag naar hoog"
+
+#: templates/single-shop.php
+msgid "Price: high to low"
+msgstr "Prijs: hoog naar laag"
+
+# --- Added in 1.12.0 (FAQ lightbox) ---
+
+#: includes/class-ecs-shop-layout.php
+msgid "FAQ"
+msgstr "Vragen"
+
+#: includes/class-ecs-shop-layout.php
+msgid "Frequently asked questions"
+msgstr "Veelgestelde vragen"
+
+#: includes/class-ecs-shop-layout.php
+msgid "Close"
+msgstr "Sluiten"
+
+# --- Added in 1.14.0 (cross-shop cart notice) ---
+
+#: includes/class-ecs-shop-layout.php
+#, php-format
+msgid "You have a cart from %1$s (%2$d credits). Empty it to start shopping %3$s."
+msgstr "Je hebt een winkelwagen bij %1$s (%2$d credits). Leeg deze om bij %3$s te winkelen."
+
+#: includes/class-ecs-shop-layout.php
+msgid "Empty cart & shop here"
+msgstr "Leeg winkelwagen & shop hier"
+
+#: includes/class-ecs-auth.php
+msgid "One moment…"
+msgstr "Een moment…"
+
+#: includes/class-ecs-auth.php
+#: templates/auth-form.php
+msgid "Enter shop"
+msgstr "Naar de shop"
+
+#: includes/class-ecs-auth.php
+msgid "Your session has expired. Please open the link in your invite email again."
+msgstr "Je sessie is verlopen. Open de link in je uitnodigingsmail opnieuw."
+
+#: includes/class-ecs-auth.php
+msgid "Too many attempts. Please try again later."
+msgstr "Te veel pogingen. Probeer het later opnieuw."
+
+#: templates/auth-form.php
+msgid "Your browser blocked the cookie this shop needs to sign you in. Please accept cookies for this website, then open the link in your invite email again."
+msgstr "Je browser blokkeert de cookie die deze shop nodig heeft om je aan te melden. Accepteer de cookies voor deze website en open daarna de link in je uitnodigingsmail opnieuw."
+
+#: templates/auth-form.php
+msgid "Do you have an invitation and still see this message? Then your browser is blocking cookies. Accept the cookies for this website and open the link in your invite email again."
+msgstr "Heb je een uitnodiging en zie je dit bericht toch? Dan blokkeert je browser cookies. Accepteer de cookies voor deze website en open de link in je uitnodigingsmail opnieuw."
+
+#: includes/class-ecs-cart-drawer.php
+msgid "You have %s to spend. Donate it to charity — nothing goes to waste."
+msgstr "Je hebt %s te besteden. Doneer het aan een goed doel — niets gaat verloren."
+
+#: includes/class-ecs-cart-drawer.php
+msgid "You have %s left after this cart. Donate it to charity — nothing goes to waste."
+msgstr "Je hebt nog %s over na deze winkelwagen. Doneer het aan een goed doel — niets gaat verloren."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Product import"
+msgstr "Product Import"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import products"
+msgstr "Producten Import"
+
+#. translators: 1: records processed so far, 2: total records in the feed
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Processed: %1$s of %2$s"
+msgstr "Verwerkt: %1$s van %2$s"
+
+#. translators: 1: created, 2: updated, 3: skipped, 4: deleted record counts
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Created: %1$s · Updated: %2$s · Skipped: %3$s · Deleted: %4$s"
+msgstr "Aangemaakt: %1$s · Bijgewerkt: %2$s · Overgeslagen: %3$s · Verwijderd: %4$s"
+
+#. translators: 1: created, 2: updated, 3: skipped, 4: deleted record counts
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Import finished: %1$s created, %2$s updated, %3$s skipped, %4$s deleted."
+msgstr "Import voltooid: %1$s aangemaakt, %2$s bijgewerkt, %3$s overgeslagen, %4$s verwijderd."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The import stopped before it finished. Please contact your developer."
+msgstr "De import is gestopt voordat hij klaar was. Neem contact op met je ontwikkelaar."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Run import now"
+msgstr "Import nu starten"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import running…"
+msgstr "Import loopt…"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Could not load the import status."
+msgstr "Kon de importstatus niet laden."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import started. It runs in the background and may take a few minutes."
+msgstr "De import is gestart. Hij draait op de achtergrond en kan een paar minuten duren."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "An import is already running. Please wait until it finishes."
+msgstr "Er loopt al een import. Wacht tot deze klaar is."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The import could not be started. Please contact your developer."
+msgstr "De import kon niet worden gestart. Neem contact op met je ontwikkelaar."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "WP All Import is not active."
+msgstr "WP All Import is niet actief."
+
+#. translators: %d: WP All Import import ID
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Import #%d not found."
+msgstr "Import #%d niet gevonden."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Status:"
+msgstr "Status:"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import progress"
+msgstr "Voortgang van de import"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Last activity:"
+msgstr "Laatste activiteit:"
+
+#. translators: %d: number of minutes without import progress
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "No progress for more than %d minutes. The processing cron may not be running. Please contact your developer."
+msgstr "Al meer dan %d minuten geen voortgang. Mogelijk draait de verwerkings-cron niet. Neem contact op met je ontwikkelaar."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Queued: waiting for the processing cron"
+msgstr "In de wachtrij: wacht op de verwerkings-cron"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Importing"
+msgstr "Bezig met importeren"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Finishing up (removing missing items)"
+msgstr "Afronden (ontbrekende items verwijderen)"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Finished"
+msgstr "Voltooid"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Idle"
+msgstr "Niet actief"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The product lists appear here after the next import run."
+msgstr "De productlijsten verschijnen hier na de volgende importrun."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Created"
+msgstr "Aangemaakt"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Updated"
+msgstr "Bijgewerkt"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Skipped"
+msgstr "Overgeslagen"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Deleted"
+msgstr "Verwijderd"
+
+#. translators: %s: date and time the import run started
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Products in the run of %s"
+msgstr "Producten in de run van %s"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Products in the last run"
+msgstr "Producten in de laatste run"
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The lists are updated when the import has finished."
+msgstr "De lijsten worden bijgewerkt zodra de import klaar is."
+
+#: admin/class-ecs-admin-client-import.php
+msgid "None"
+msgstr "Geen"
+
+#. translators: %d: number of skipped records that have no product to list
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Not listed here: %d skipped record(s) without a matching product or skipped by a filter rule."
+msgstr "Niet in deze lijst: %d overgeslagen record(s) zonder bijbehorend product of overgeslagen door een filterregel."
+
+#. translators: %d: number of products missing from the import file that were already unpublished before this run
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Not listed here: %d product(s) that were already unpublished in an earlier run."
+msgstr "Niet in deze lijst: %d product(en) die al in een eerdere run offline zijn gehaald."
+
+#. translators: %d: product ID
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "#%d (no longer exists)"
+msgstr "#%d (bestaat niet meer)"
+
+#. Marker after a product name on the picking slip when the product no longer exists.
+#: templates/pdf/pdf-picking-slip.php
+msgid "(deleted)"
+msgstr "(verwijderd)"
+
+#. translators: %s: pickup location
+#: templates/pdf/pdf-order-overview.php
+#, php-format
+msgid "Pickup: %s"
+msgstr "Afhalen: %s"
+
+#. translators: %s: delivery address on one line
+#: templates/pdf/pdf-order-overview.php
+#, php-format
+msgid "Home delivery: %s"
+msgstr "Thuisbezorging: %s"

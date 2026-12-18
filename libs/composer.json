@@ -1,0 +1,30 @@
+{
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@php build/build.php"
+        ],
+        "post-update-cmd": [
+            "@php build/build.php"
+        ]
+    },
+    "extra": {
+        "strauss": {
+            "target_directory": "vendor-prefixed",
+            "namespace_prefix": "ECS\\Vendor\\",
+            "classmap_prefix": "ECS_Vendor_",
+            "constant_prefix": "ECS_VENDOR_",
+            "packages": [
+                "dompdf/dompdf",
+                "dompdf/php-font-lib",
+                "dompdf/php-svg-lib",
+                "masterminds/html5",
+                "sabberworm/php-css-parser",
+                "thecodingmachine/safe"
+            ],
+            "delete_vendor_packages": false
+        }
+    }
+}

@@ -1,0 +1,257 @@
+/* ==========================================================
+   Employer Credit Shop — Frontend Auth Styles
+   ========================================================== */
+
+/* Auth wrapper — centered card layout
+   -------------------------------------------------------- */
+.ecs-auth-wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 99vh;
+	padding: 40px 20px;
+	background-color: #f5f5f5;
+}
+
+.ecs-auth-card {
+	background: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+	max-width: 460px;
+	width: 100%;
+	padding: 48px 40px;
+	text-align: center;
+}
+
+/* Header with employer branding
+   -------------------------------------------------------- */
+.ecs-auth-header {
+	margin-bottom: 32px;
+}
+
+.ecs-auth-logo {
+	max-width: 160px;
+	height: auto;
+	margin-bottom: 16px;
+}
+
+.ecs-auth-employer {
+	font-size: 22px;
+	font-weight: 600;
+	color: #1a1a2e;
+	margin: 0;
+}
+
+/* Headings and text
+   -------------------------------------------------------- */
+.ecs-auth-heading {
+	font-size: 20px;
+	font-weight: 600;
+	color: #1a1a2e;
+	margin: 0 0 8px;
+}
+
+.ecs-auth-subtext {
+	font-size: 15px;
+	color: #4a4a68;
+	line-height: 1.5;
+	margin: 0 0 24px;
+}
+
+/* Form
+   -------------------------------------------------------- */
+.ecs-auth-form {
+	text-align: left;
+}
+
+.ecs-auth-field {
+	margin-bottom: 16px;
+}
+
+.ecs-auth-field input[type="email"] {
+	width: 100%;
+	padding: 12px 16px;
+	font-size: 15px;
+	border: 2px solid #e2e4e9;
+	border-radius: 8px;
+	outline: none;
+	transition: border-color 0.2s;
+	box-sizing: border-box;
+}
+
+.ecs-auth-field input[type="email"]:focus {
+	border-color: var(--ecs-amber, #4338ca);
+	box-shadow: 0 0 0 3px rgba(var(--ecs-amber-rgb, 67, 56, 202), 0.15);
+}
+
+/* Submit button
+   -------------------------------------------------------- */
+.ecs-auth-button {
+	display: block;
+	width: 100%;
+	padding: 14px 24px;
+	font-size: 16px;
+	font-weight: 600;
+	color: #ffffff;
+	background-color: var(--ecs-amber, #4338ca);
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: background-color 0.2s;
+}
+
+.ecs-auth-button:hover {
+	background-color: var(--ecs-amber-dark, #3730a3);
+}
+
+.ecs-auth-button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+/* Inline error
+   -------------------------------------------------------- */
+.ecs-auth-inline-error {
+	background: #fef2f2;
+	border: 1px solid #fecaca;
+	border-radius: 6px;
+	color: #dc2626;
+	font-size: 14px;
+	padding: 10px 14px;
+	margin-bottom: 16px;
+	text-align: left;
+}
+
+.ecs-auth-login-link {
+	display: block;
+	margin-top: 6px;
+	color: inherit;
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+/* Message blocks (error / info)
+   -------------------------------------------------------- */
+.ecs-auth-message {
+	padding: 24px;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.ecs-auth-message .dashicons {
+	font-size: 36px;
+	width: 36px;
+	height: 36px;
+	display: block;
+	margin: 0 auto 12px;
+}
+
+.ecs-auth-message p {
+	font-size: 15px;
+	line-height: 1.5;
+	margin: 0;
+}
+
+.ecs-auth-message--error {
+	background: #fef2f2;
+	color: #991b1b;
+}
+
+.ecs-auth-message--error .dashicons {
+	color: #dc2626;
+}
+
+.ecs-auth-message--info {
+	background: #f0f6fc;
+	color: #1e3a5f;
+}
+
+.ecs-auth-message--info .dashicons {
+	color: #2271b1;
+}
+
+/* Secondary hint inside a message block — lighter than the message it
+   follows, so the primary sentence still reads first.
+   -------------------------------------------------------- */
+.ecs-auth-hint {
+	margin-top: 12px !important;
+	padding-top: 12px;
+	border-top: 1px solid rgba(0, 0, 0, 0.08);
+	font-size: 13px !important;
+	opacity: 0.8;
+}
+
+/* Shop page (authenticated) — basic styles
+   -------------------------------------------------------- */
+.ecs-shop-wrapper {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 40px 20px;
+}
+
+.ecs-shop-header {
+	text-align: center;
+	margin-bottom: 32px;
+}
+
+.ecs-shop-logo {
+	max-width: 160px;
+	height: auto;
+	margin-bottom: 16px;
+}
+
+.ecs-shop-title {
+	font-size: 28px;
+	font-weight: 600;
+	color: #1a1a2e;
+	margin: 0 0 12px;
+}
+
+.ecs-shop-description {
+	font-size: 15px;
+	color: #4a4a68;
+	line-height: 1.6;
+	max-width: 680px;
+	margin: 0 auto;
+}
+
+/* Token balance bar
+   -------------------------------------------------------- */
+.ecs-token-balance-bar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: linear-gradient(135deg, var(--ecs-amber, #4338ca) 0%, var(--ecs-amber-light, #6366f1) 100%);
+	color: #ffffff;
+	border-radius: 10px;
+	padding: 16px 24px;
+	margin-bottom: 32px;
+}
+
+.ecs-token-balance-label {
+	font-size: 14px;
+	opacity: 0.9;
+}
+
+.ecs-token-balance-value {
+	font-size: 22px;
+	font-weight: 700;
+}
+
+/* Responsive
+   -------------------------------------------------------- */
+@media (max-width: 520px) {
+	.ecs-auth-card {
+		padding: 32px 24px;
+	}
+
+	.ecs-auth-employer {
+		font-size: 18px;
+	}
+
+	.ecs-token-balance-bar {
+		flex-direction: column;
+		text-align: center;
+		gap: 4px;
+	}
+}

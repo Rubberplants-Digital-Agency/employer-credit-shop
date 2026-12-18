@@ -1,0 +1,550 @@
+/* ==========================================================
+   Employer Credit Shop — Checkout page styling
+   Scoped under body.ecs-shop-session.
+   ========================================================== */
+
+body.ecs-shop-session {
+	background: var(--ecs-offwhite, #f7f7f7) !important;
+}
+
+.ecs-shop-session #wrapper,
+.ecs-shop-session #main,
+.ecs-shop-session .page-wrapper-inner,
+.ecs-shop-session .entry-content {
+	background: transparent !important;
+	padding-top: 0 !important;
+}
+
+/* --- Intro heading --- */
+.ecs-checkout-intro {
+	max-width: 1320px;
+	margin: 40px auto 28px;
+	padding: 0 24px;
+	text-align: center;
+}
+.ecs-checkout-intro__title {
+	font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+	font-weight: 700;
+	color: #2d2d2d;
+	line-height: 1.2;
+	margin: 0 0 6px;
+}
+.ecs-checkout-intro__subtitle {
+	font-size: 0.95rem;
+	color: #7a7a7a;
+	margin: 0;
+}
+.ecs-checkout-intro__back {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: 16px;
+	margin-bottom: 15px;
+	padding: 9px 18px;
+	font-size: 0.88rem;
+	font-weight: 600;
+	color: var(--ecs-amber-deep, #9a6400);
+	background: var(--ecs-amber-pale, #fdf0d5);
+	border-radius: 10px;
+	text-decoration: none;
+	transition: background-color 0.2s, color 0.2s;
+}
+.ecs-checkout-intro__back:hover,
+.ecs-checkout-intro__back:focus {
+	background: var(--ecs-amber, #d78e00);
+	color: #fff;
+	outline: none;
+}
+.ecs-checkout-intro__back svg {
+	flex-shrink: 0;
+	transition: transform 0.2s;
+}
+.ecs-checkout-intro__back:hover svg {
+	transform: translateX(-3px);
+}
+
+/* --- Outer layout ---
+   Three possible structures:
+   A) Block-based: form.checkout.row contains .large-7 + .large-5 columns directly.
+   B) Flatsome template: form.checkout > .row > .large-7 + .large-5.
+   C) Vanilla WC: form.checkout contains #customer_details + order review.
+   Handle all three. */
+
+.ecs-shop-session form.checkout,
+.ecs-shop-session form.checkout.row {
+	display: grid !important;
+	grid-template-columns: 1fr 400px !important;
+	gap: 40px !important;
+	align-items: start !important;
+	max-width: 1320px !important;
+	margin: 0 auto !important;
+	padding: 0 24px 80px !important;
+	width: 100% !important;
+}
+
+/* Case B: if the form has a single `.row` child, let the row be the grid and the
+   form itself just centers. */
+.ecs-shop-session form.checkout:has(> .row) {
+	display: block !important;
+	padding: 0 24px 80px !important;
+}
+.ecs-shop-session form.checkout > .row {
+	display: grid !important;
+	grid-template-columns: 1fr 400px !important;
+	gap: 40px !important;
+	align-items: start !important;
+	max-width: none !important;
+	width: 100% !important;
+	margin: 0 !important;
+}
+
+/* Neutralize Flatsome .col widths + .col-inner padding */
+.ecs-shop-session form.checkout .col,
+.ecs-shop-session form.checkout .large-7,
+.ecs-shop-session form.checkout .large-5 {
+	width: 100% !important;
+	max-width: none !important;
+	min-height: 0 !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	flex: initial !important;
+}
+
+.ecs-shop-session form.checkout .col-inner,
+.ecs-shop-session form.checkout .is-well,
+.ecs-shop-session form.checkout .entry-content {
+	padding: 0 !important;
+	margin: 0 !important;
+	max-width: none !important;
+	width: 100% !important;
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+	border-radius: 0 !important;
+}
+
+@media (max-width: 992px) {
+	.ecs-shop-session form.checkout,
+	.ecs-shop-session form.checkout.row,
+	.ecs-shop-session form.checkout > .row {
+		grid-template-columns: 1fr !important;
+		gap: 24px !important;
+	}
+	.ecs-shop-session form.checkout .large-5 {
+		order: -1 !important;
+	}
+}
+
+/* Customer details column (WC wraps billing/shipping in #customer_details) */
+.ecs-shop-session form.checkout #customer_details,
+.ecs-shop-session form.checkout .col2-set {
+	display: block !important;
+	width: 100% !important;
+	float: none !important;
+	max-width: none !important;
+}
+.ecs-shop-session form.checkout #customer_details .col-1,
+.ecs-shop-session form.checkout #customer_details .col-2,
+.ecs-shop-session form.checkout .col2-set .col-1,
+.ecs-shop-session form.checkout .col2-set .col-2 {
+	width: 100% !important;
+	max-width: none !important;
+	float: none !important;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+/* Review sidebar on mobile goes on top */
+@media (max-width: 992px) {
+	.ecs-shop-session form.checkout #order_review_heading,
+	.ecs-shop-session form.checkout #order_review {
+		order: -1;
+	}
+}
+
+/* --- Panels (Billing / Shipping / Delivery / Payment) --- */
+.ecs-shop-session form.checkout .woocommerce-billing-fields,
+.ecs-shop-session form.checkout .woocommerce-shipping-fields,
+.ecs-shop-session form.checkout .woocommerce-additional-fields,
+.ecs-shop-session #ecs-delivery-choice-wrap,
+.ecs-shop-session form.checkout #payment {
+	background: #ffffff !important;
+	border-radius: 20px !important;
+	padding: 28px 32px !important;
+	box-shadow: 0 8px 40px rgba(45, 45, 45, 0.06) !important;
+	margin: 0 0 20px !important;
+	border: none !important;
+}
+
+.ecs-shop-session form.checkout .woocommerce-billing-fields h3,
+.ecs-shop-session form.checkout .woocommerce-shipping-fields h3,
+.ecs-shop-session form.checkout .woocommerce-additional-fields h3,
+.ecs-shop-session #ecs-delivery-choice-wrap::before,
+.ecs-shop-session form.checkout #payment .woocommerce-input-wrapper h3 {
+	font-size: 1.15rem !important;
+	font-weight: 700 !important;
+	color: #2d2d2d !important;
+	line-height: 1.3 !important;
+	padding: 0 !important;
+	margin: 0 0 20px !important;
+	border: none !important;
+	background: none !important;
+}
+
+/* Inject a title above the delivery-choice wrapper */
+.ecs-shop-session #ecs-delivery-choice-wrap {
+	position: relative;
+}
+.ecs-shop-session #ecs-delivery-choice-wrap::before {
+	content: attr(data-title);
+	display: block;
+}
+.ecs-shop-session #ecs-delivery-choice-wrap::after {
+	content: attr(data-subtitle);
+	display: block;
+	font-size: 0.82rem;
+	color: #7a7a7a;
+	font-weight: 400;
+	margin: -16px 0 20px;
+}
+
+/* Credit shoppers never use WC's native shipping column — delivery is driven by
+   our own `#ecs-delivery-choice-wrap`. Hide the whole shipping panel + its toggle. */
+.ecs-shop-session form.checkout .woocommerce-shipping-fields,
+.ecs-shop-session form.checkout #ship-to-different-address,
+.ecs-shop-session form.checkout .shipping_address {
+	display: none !important;
+}
+
+/* --- Form fields --- */
+.ecs-shop-session form.checkout .form-row {
+	padding: 0 !important;
+	margin: 0 0 16px !important;
+}
+.ecs-shop-session form.checkout .form-row-first,
+.ecs-shop-session form.checkout .form-row-last {
+	width: calc(50% - 8px) !important;
+	display: inline-block;
+	vertical-align: top;
+}
+.ecs-shop-session form.checkout .form-row-first {
+	margin-right: 8px !important;
+}
+.ecs-shop-session form.checkout .form-row-last {
+	margin-left: 8px !important;
+}
+.ecs-shop-session form.checkout .form-row-wide {
+	width: 100% !important;
+	clear: both;
+}
+
+@media (max-width: 549px) {
+	.ecs-shop-session form.checkout .form-row-first,
+	.ecs-shop-session form.checkout .form-row-last {
+		width: 100% !important;
+		margin-left: 0 !important;
+		margin-right: 0 !important;
+	}
+}
+
+.ecs-shop-session form.checkout .form-row > label {
+	display: block !important;
+	font-weight: 500 !important;
+	font-size: 0.82rem !important;
+	color: #2d2d2d !important;
+	margin: 0 0 6px !important;
+	line-height: 1.4 !important;
+}
+.ecs-shop-session form.checkout .form-row .required {
+	color: var(--ecs-amber-dark, #b87700) !important;
+	font-weight: 700 !important;
+	text-decoration: none !important;
+}
+.ecs-shop-session form.checkout .form-row .optional {
+	color: #7a7a7a !important;
+	font-weight: 400 !important;
+}
+
+.ecs-shop-session form.checkout .form-row .input-text,
+.ecs-shop-session form.checkout .form-row select,
+.ecs-shop-session form.checkout .form-row textarea,
+.ecs-shop-session form.checkout .form-row .select2-selection {
+	width: 100% !important;
+	max-width: none !important;
+	min-width: 0 !important;
+	padding: 12px 16px !important;
+	margin: 0 !important;
+	font-size: 0.95rem !important;
+	color: #2d2d2d !important;
+	background: #fafafa !important;
+	border: 1.5px solid #e2e2e2 !important;
+	border-radius: 10px !important;
+	box-shadow: none !important;
+	height: auto !important;
+	line-height: 1.4 !important;
+	flex: 1 1 100% !important;
+	transition: all 0.3s ease !important;
+}
+
+/* WC wraps each field value in .woocommerce-input-wrapper — force full width. */
+.ecs-shop-session form.checkout .form-row .woocommerce-input-wrapper {
+	display: block !important;
+	width: 100% !important;
+	max-width: none !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+.ecs-shop-session form.checkout .form-row .input-text:hover,
+.ecs-shop-session form.checkout .form-row select:hover,
+.ecs-shop-session form.checkout .form-row textarea:hover {
+	border-color: #c8c8c8 !important;
+}
+.ecs-shop-session form.checkout .form-row .input-text:focus,
+.ecs-shop-session form.checkout .form-row select:focus,
+.ecs-shop-session form.checkout .form-row textarea:focus {
+	border-color: var(--ecs-amber, #d78e00) !important;
+	background: #ffffff !important;
+	box-shadow: 0 0 0 4px rgba(var(--ecs-amber-rgb, 215, 142, 0),0.08) !important;
+	outline: none !important;
+}
+.ecs-shop-session form.checkout .form-row textarea {
+	min-height: 90px !important;
+	resize: vertical;
+	line-height: 1.6 !important;
+}
+
+/* Select2 (WC's country/state dropdowns) */
+.ecs-shop-session form.checkout .select2-container .select2-selection--single {
+	height: auto !important;
+	padding: 6px 8px !important;
+}
+.ecs-shop-session form.checkout .select2-container .select2-selection__rendered {
+	line-height: 1.5 !important;
+	color: #2d2d2d !important;
+}
+.ecs-shop-session form.checkout .select2-container .select2-selection__arrow {
+	height: 100% !important;
+	right: 8px !important;
+}
+
+/* --- Order review sidebar --- */
+.ecs-shop-session form.checkout #order_review_heading {
+	font-size: 1.1rem !important;
+	font-weight: 700 !important;
+	color: #2d2d2d !important;
+	margin: 0 0 16px !important;
+	padding: 0 !important;
+}
+
+.ecs-shop-session form.checkout #order_review {
+	background: #ffffff !important;
+	border-radius: 20px !important;
+	padding: 28px !important;
+	box-shadow: 0 8px 40px rgba(45, 45, 45, 0.06) !important;
+}
+
+/* Sticky sits on the whole right column so the privacy text moves with it. */
+.ecs-shop-session form.checkout .checkout-sidebar {
+	position: sticky;
+	top: 92px;
+}
+@media (max-width: 992px) {
+	.ecs-shop-session form.checkout .checkout-sidebar {
+		position: static !important;
+	}
+}
+
+/* Privacy note sits outside #order_review — small muted text below the panel. */
+.ecs-shop-session form.checkout .woocommerce-privacy-policy-text {
+	font-size: 0.82rem !important;
+	color: #7a7a7a !important;
+	margin: 14px 4px 0 !important;
+	line-height: 1.6 !important;
+}
+.ecs-shop-session form.checkout .woocommerce-privacy-policy-text p {
+	margin: 0 !important;
+}
+.ecs-shop-session form.checkout .woocommerce-privacy-policy-text a {
+	color: var(--ecs-amber-dark, #b87700) !important;
+	text-decoration: underline;
+}
+
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table {
+	border: none !important;
+	background: none !important;
+	margin: 0 0 20px !important;
+	width: 100% !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table thead {
+	display: none;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tbody td,
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tbody th {
+	padding: 12px 0 !important;
+	border: none !important;
+	border-bottom: 1px solid #f0f0f0 !important;
+	background: none !important;
+	vertical-align: middle !important;
+	font-size: 0.88rem !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tbody tr:last-child td,
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tbody tr:last-child th {
+	border-bottom: none !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table .product-name {
+	color: #2d2d2d !important;
+	font-weight: 500 !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table .product-quantity {
+	color: #7a7a7a !important;
+	margin-left: 6px;
+	font-weight: 400 !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table .product-total,
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot .amount {
+	color: var(--ecs-amber-dark, #b87700) !important;
+	font-weight: 700 !important;
+	text-align: right !important;
+}
+
+/* Totals */
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot tr {
+	background: none !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot th,
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot td {
+	padding: 8px 0 !important;
+	border: none !important;
+	font-size: 0.88rem !important;
+	background: none !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot th {
+	color: #7a7a7a !important;
+	font-weight: 500 !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot .order-total th,
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot .order-total td {
+	font-size: 1rem !important;
+	padding-top: 16px !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot .order-total th {
+	color: #2d2d2d !important;
+	font-weight: 700 !important;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-size: 0.78rem !important;
+}
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot .order-total td,
+.ecs-shop-session form.checkout .woocommerce-checkout-review-order-table tfoot .order-total .amount {
+	font-size: 1.5rem !important;
+	font-weight: 900 !important;
+	color: var(--ecs-amber-dark, #b87700) !important;
+}
+
+/* --- Payment ---
+   Lives inside #order_review (which is already a card), so no extra bg/padding/shadow. */
+.ecs-shop-session form.checkout #payment {
+	background: transparent !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	padding: 0 !important;
+	margin: 16px 0 0 !important;
+}
+.ecs-shop-session form.checkout #payment .wc_payment_methods {
+	padding: 0 !important;
+	margin: 0 0 16px !important;
+	border: none !important;
+	background: none !important;
+	list-style: none !important;
+}
+.ecs-shop-session form.checkout #payment .wc_payment_methods li {
+	background: linear-gradient(135deg, var(--ecs-amber-pale, #fdf0d5), rgba(var(--ecs-amber-pale-rgb, 253, 240, 213),0.5)) !important;
+	border: 1px solid rgba(var(--ecs-amber-rgb, 215, 142, 0),0.15) !important;
+	border-radius: 14px !important;
+	padding: 16px 20px !important;
+	margin: 0 0 8px !important;
+	list-style: none !important;
+}
+.ecs-shop-session form.checkout #payment .wc_payment_methods li label {
+	font-weight: 700 !important;
+	color: var(--ecs-amber-deep, #9a6400) !important;
+}
+.ecs-shop-session form.checkout #payment .payment_box {
+	background: transparent !important;
+	padding: 8px 0 0 !important;
+	margin: 8px 0 0 !important;
+	color: #4a4a4a !important;
+}
+.ecs-shop-session form.checkout #payment .payment_box::before {
+	display: none !important;
+}
+
+/* Terms + Place Order */
+.ecs-shop-session form.checkout .woocommerce-terms-and-conditions-wrapper {
+	margin: 8px 0 16px !important;
+}
+.ecs-shop-session form.checkout .form-row.place-order {
+	padding: 0 !important;
+	margin: 0 !important;
+}
+.ecs-shop-session form.checkout #place_order {
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	gap: 10px !important;
+	width: 100% !important;
+	padding: 16px !important;
+	border: none !important;
+	border-radius: 12px !important;
+	background: var(--ecs-amber, #d78e00) !important;
+	color: #ffffff !important;
+	font-family: inherit !important;
+	font-weight: 700 !important;
+	font-size: 1rem !important;
+	cursor: pointer !important;
+	text-transform: none !important;
+	letter-spacing: 0 !important;
+	box-shadow: 0 4px 24px rgba(var(--ecs-amber-rgb, 215, 142, 0),0.2) !important;
+	transition: all 0.4s ease !important;
+}
+.ecs-shop-session form.checkout #place_order:hover {
+	background: var(--ecs-amber-dark, #b87700) !important;
+	color: #ffffff !important;
+	box-shadow: 0 8px 32px rgba(var(--ecs-amber-rgb, 215, 142, 0),0.35) !important;
+	transform: translateY(-2px) !important;
+}
+.ecs-shop-session form.checkout #place_order:active {
+	transform: translateY(0) scale(0.98) !important;
+}
+.ecs-shop-session form.checkout #place_order[disabled] {
+	background: #e2e2e2 !important;
+	color: #7a7a7a !important;
+	box-shadow: none !important;
+	cursor: not-allowed !important;
+	transform: none !important;
+}
+
+/* Inline notices */
+.ecs-shop-session .woocommerce-error,
+.ecs-shop-session .woocommerce-info,
+.ecs-shop-session .woocommerce-message {
+	border-radius: 12px !important;
+	border: 1px solid transparent !important;
+	padding: 14px 18px !important;
+	margin: 0 0 20px !important;
+	background: #fff !important;
+	box-shadow: 0 8px 40px rgba(45, 45, 45, 0.06) !important;
+}
+.ecs-shop-session .woocommerce-error {
+	border-color: #f5c6cb !important;
+	color: #c0392b !important;
+}
+.ecs-shop-session .woocommerce-info {
+	border-color: #bee5eb !important;
+	color: #2980b9 !important;
+}
+.ecs-shop-session .woocommerce-message {
+	border-color: #c8e6c9 !important;
+	color: #27ae60 !important;
+}

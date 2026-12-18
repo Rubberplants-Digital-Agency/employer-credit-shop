@@ -1,0 +1,179 @@
+/* ==========================================================
+   Employer Credit Shop — Admin klantimport
+   ========================================================== */
+
+/* Statusblok
+   -------------------------------------------------------- */
+.ecs-import-status {
+	max-width: 640px;
+}
+
+.ecs-import-status__phase {
+	margin-top: 0;
+}
+
+.ecs-import-status [hidden] {
+	display: none;
+}
+
+/* Voortgangsbalk
+   -------------------------------------------------------- */
+.ecs-import-progress {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 12px 0;
+}
+
+.ecs-import-progress__track {
+	flex: 1;
+	height: 16px;
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	overflow: hidden;
+}
+
+.ecs-import-progress__fill {
+	height: 100%;
+	width: 0;
+	background-color: var(--wp-admin-theme-color, #2271b1);
+	transition: width 0.4s ease;
+}
+
+.ecs-import-progress__percent {
+	min-width: 3em;
+	text-align: right;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+	color: #1d2327;
+}
+
+/* Lopende run: bewegende strepen, zodat zichtbaar is dat er iets gebeurt
+   ook als het percentage een tijd gelijk blijft. */
+.ecs-import-status.is-running .ecs-import-progress__fill {
+	background-image: linear-gradient(
+		45deg,
+		rgba(255, 255, 255, 0.2) 25%,
+		transparent 25%,
+		transparent 50%,
+		rgba(255, 255, 255, 0.2) 50%,
+		rgba(255, 255, 255, 0.2) 75%,
+		transparent 75%,
+		transparent
+	);
+	background-size: 16px 16px;
+	animation: ecs-import-stripes 1s linear infinite;
+}
+
+.ecs-import-status.is-done .ecs-import-progress__fill {
+	background-color: #00a32a;
+}
+
+/* Productlijsten van de laatste run
+   -------------------------------------------------------- */
+.ecs-import-items__title {
+	margin-top: 32px;
+}
+
+.ecs-import-items {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin-top: 12px;
+}
+
+.ecs-import-items__col {
+	min-width: 0;
+	padding: 16px 20px;
+	background: #fff;
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	border-top: 3px solid #c3c4c7;
+	border-radius: 8px;
+}
+
+.ecs-import-items__col--created {
+	border-top-color: #00a32a;
+}
+
+.ecs-import-items__col--updated {
+	border-top-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.ecs-import-items__col--deleted {
+	border-top-color: #d63638;
+}
+
+.ecs-import-items__col h3 {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.ecs-import-items__col h3 .count {
+	font-weight: 400;
+	color: #646970;
+}
+
+/* Lange lijsten (vaak "Overgeslagen") scrollen binnen de kolom. */
+.ecs-import-items__col ul {
+	max-height: 420px;
+	margin: 0;
+	overflow-y: auto;
+}
+
+.ecs-import-items__col li {
+	margin: 0;
+	padding: 6px 0;
+	border-top: 1px solid #f0f0f1;
+	overflow-wrap: anywhere;
+}
+
+.ecs-import-items__col li:first-child {
+	border-top: 0;
+}
+
+/* Poststatus van een product dat op concept is gezet in plaats van gewist. */
+.ecs-import-items__status {
+	display: inline-block;
+	margin-left: 4px;
+	padding: 0 6px;
+	font-size: 11px;
+	line-height: 18px;
+	color: #50575e;
+	background: #f0f0f1;
+	border-radius: 9px;
+	vertical-align: 1px;
+}
+
+.ecs-import-items__sku {
+	display: block;
+	font-size: 12px;
+	color: #646970;
+}
+
+@media (max-width: 1280px) {
+	.ecs-import-items {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 782px) {
+	.ecs-import-items {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@keyframes ecs-import-stripes {
+	from { background-position: 16px 0; }
+	to   { background-position: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ecs-import-progress__fill {
+		transition: none;
+	}
+
+	.ecs-import-status.is-running .ecs-import-progress__fill {
+		animation: none;
+	}
+}

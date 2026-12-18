@@ -1,0 +1,30 @@
+# Composer's own install output inside libs/. The plugin only loads
+# libs/vendor-prefixed/, which Strauss generates and which is committed, so a
+# clone and the release zip work without running Composer.
+/libs/vendor/
+
+# Downloaded build tooling (build.php fetches strauss.phar on demand).
+/libs/build/strauss.phar
+
+# Distribution archives
+*.zip
+
+# OS and editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.worktrees/
+
+# Environment files with credentials
+.env
+.env.*
+!.env.example
+
+# Local Claude Code settings and agent worktrees
+.claude/settings.local.json
+.claude/worktrees/
+
+# Logs and Node packages
+*.log
+node_modules/

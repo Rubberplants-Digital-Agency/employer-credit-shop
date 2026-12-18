@@ -1,0 +1,128 @@
+# Publishes a release for every tag v<version> on main: checks that the tag is a plain
+# version newer than the latest release, that the tag, the plugin header and readme.txt
+# agree and that no text file holds a stray control character, then builds
+# employer-credit-shop.zip (folder employer-credit-shop/, which
+# WordPress installs) and info.json (requirements, tested version and changelog, which the
+# update check reads) and attaches both. Sites find them through the plugin's Update URI.
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions: {}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    # The release environment only accepts v* tags. Its required reviewer, who approves
+    # each release before it runs, is added once the repo is public (private repos on
+    # our plan cannot have one).
+    environment: release
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      # Sites install whatever is released, so only a version tag on a commit
+      # that is on main may become one. No leading zeros: sort -V and
+      # WordPress disagree on 1.02 against 1.2.
+      - name: Check the tag
+        run: |
+          if ! [[ "$GITHUB_REF_NAME" =~ ^v(0|[1-9][0-9]*)(\.(0|[1-9][0-9]*)){1,3}$ ]]; then
+            echo "Tag $GITHUB_REF_NAME is not a version like v1.6.1."
+            exit 1
+          fi
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then
+            echo "Tag $GITHUB_REF_NAME does not point at a commit on main."
+            exit 1
+          fi
+
+      - name: Check the version
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          header="$(sed -n 's/^ \* Version: *//p' employer-credit-shop.php)"
+          constant="$(sed -n "s/^define( 'ECS_VERSION', '\([^']*\)' );.*/\1/p" employer-credit-shop.php)"
+          stable="$(sed -n 's/^Stable tag: *//p' readme.txt)"
+          if [ "$tag" != "$header" ] || [ "$tag" != "$constant" ] || [ "$tag" != "$stable" ]; then
+            echo "Tag $tag, header $header, ECS_VERSION $constant and Stable tag $stable must match."
+            exit 1
+          fi
+
+      # Publishing marks the release as latest, so an older version would hide
+      # the newer ones from every site. Empty when nothing is released yet;
+      # an API failure fails the step rather than passing as "no release".
+      - name: Find the latest release
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --limit 1000 --json tagName,isLatest --jq '.[] | select(.isLatest) | .tagName')"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      # sort -V orders 1.2 < 1.2.0 < 1.10, as WordPress' version_compare() does.
+      - name: Check the version is newer
+        env:
+          LATEST: ${{ steps.latest.outputs.tag }}
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          latest="${LATEST#v}"
+          if [ -n "$latest" ] && { [ "$tag" = "$latest" ] || ! printf '%s\n%s\n' "$latest" "$tag" | sort -V -C; }; then
+            echo "Tag $GITHUB_REF_NAME is not newer than the latest release, $LATEST."
+            exit 1
+          fi
+
+      # Tab, newline and carriage return only: a stray form feed or NUL in a
+      # shipped file is almost always a copy-paste accident. The prefixed
+      # libraries are generated, so they are left out.
+      - name: Check for control characters
+        run: |
+          git ls-files -z -- '*.php' '*.css' '*.js' '*.txt' '*.yml' '*.po' '*.pot' ':!libs/vendor-prefixed' \
+            | xargs -0 -r perl -ne 'if ( /[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/ ) { print "Control character in $ARGV, line $.\n"; $bad = 1 } close ARGV if eof; END { exit( $bad ? 1 : 0 ) }'
+
+      - name: Build the zip
+        run: git archive --format=zip --prefix=employer-credit-shop/ -o employer-credit-shop.zip HEAD
+
+      # The update check offers no update without this file, rather than guess.
+      - name: Build info.json
+        run: |
+          requires="$(sed -n 's/^ \* Requires at least: *\([^[:space:]]*\).*/\1/p' employer-credit-shop.php)"
+          requires_php="$(sed -n 's/^ \* Requires PHP: *\([^[:space:]]*\).*/\1/p' employer-credit-shop.php)"
+          tested="$(sed -n 's/^Tested up to: *\([^[:space:]]*\).*/\1/p' readme.txt)"
+          for value in "$requires" "$requires_php" "$tested"; do
+            if ! [[ "$value" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]]; then
+              echo "Requires at least ($requires), Requires PHP ($requires_php) and Tested up to ($tested) must each be a version like 6.0."
+              exit 1
+            fi
+          done
+          awk '/^== Changelog ==[[:space:]]*$/ { found = 1; next } found && /^== / { exit } found' readme.txt > changelog.txt
+          if ! grep -q '[^[:space:]]' changelog.txt; then
+            echo "readme.txt has no == Changelog == section."
+            exit 1
+          fi
+          jq -n \
+            --arg version "${GITHUB_REF_NAME#v}" \
+            --arg requires "$requires" \
+            --arg requires_php "$requires_php" \
+            --arg tested "$tested" \
+            --rawfile changelog changelog.txt \
+            '{ version: $version, requires: $requires, requires_php: $requires_php, tested: $tested, changelog: $changelog }' > info.json
+
+      - name: Release notes from readme.txt
+        run: |
+          awk -v head="= ${GITHUB_REF_NAME#v} =" '$0 == head { found = 1; next } /^= / { if (found) exit } found' readme.txt > notes.md
+          test -s notes.md || echo "See readme.txt." > notes.md
+
+      # Releases are immutable once published, so the files go onto a draft
+      # first and the draft is published with them.
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" employer-credit-shop.zip info.json --draft --title "Employer Credit Shop ${GITHUB_REF_NAME#v}" --notes-file notes.md
+          gh release edit "$GITHUB_REF_NAME" --draft=false --latest

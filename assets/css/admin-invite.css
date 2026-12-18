@@ -1,0 +1,236 @@
+/* ==========================================================
+   Employer Credit Shop — Admin Invite Metabox
+   ========================================================== */
+
+/* Stats bar
+   -------------------------------------------------------- */
+.ecs-stats-bar {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.ecs-stat {
+	flex: 1;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 12px 16px;
+	text-align: center;
+}
+
+.ecs-stat__label {
+	display: block;
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	color: #646970;
+	margin-bottom: 4px;
+}
+
+.ecs-stat__value {
+	display: block;
+	font-size: 24px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.ecs-stat--invited .ecs-stat__value {
+	color: #2271b1;
+}
+
+.ecs-stat--active .ecs-stat__value {
+	color: #dba617;
+}
+
+.ecs-stat--completed .ecs-stat__value {
+	color: #00a32a;
+}
+
+/* Add invites form
+   -------------------------------------------------------- */
+.ecs-add-invites {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 16px;
+	margin-bottom: 20px;
+}
+
+.ecs-add-invites h3 {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.ecs-add-invites textarea {
+	width: 100%;
+	min-height: 100px;
+	margin-bottom: 12px;
+	font-family: inherit;
+}
+
+.ecs-add-invites__actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.ecs-add-invites__actions label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	color: #646970;
+}
+
+.ecs-add-invites__info {
+	margin: 8px 0 0;
+	font-size: 13px;
+	color: #646970;
+}
+
+/* Result messages
+   -------------------------------------------------------- */
+.ecs-notice {
+	padding: 10px 14px;
+	border-radius: 4px;
+	margin-bottom: 16px;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.ecs-notice--success {
+	background: #edfaef;
+	border: 1px solid #00a32a;
+	color: #00642b;
+}
+
+.ecs-notice--error {
+	background: #fcf0f1;
+	border: 1px solid #d63638;
+	color: #8a1114;
+}
+
+.ecs-notice--info {
+	background: #f0f6fc;
+	border: 1px solid #2271b1;
+	color: #135e96;
+}
+
+/* Filter links
+   -------------------------------------------------------- */
+.ecs-filter-links {
+	margin: 0 0 12px;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	gap: 4px;
+}
+
+.ecs-filter-links li {
+	display: inline;
+}
+
+.ecs-filter-links a {
+	text-decoration: none;
+	padding: 4px 10px;
+	border-radius: 3px;
+	font-size: 13px;
+	color: #2271b1;
+	cursor: pointer;
+}
+
+.ecs-filter-links a:hover,
+.ecs-filter-links a.current {
+	background: #2271b1;
+	color: #fff;
+}
+
+.ecs-filter-links .count {
+	color: inherit;
+	opacity: 0.75;
+	font-size: 12px;
+}
+
+/* Invites table
+   -------------------------------------------------------- */
+.ecs-invites-table {
+	margin-top: 0;
+}
+
+.ecs-invites-table .column-email {
+	width: 28%;
+}
+
+.ecs-invites-table .column-status {
+	width: 10%;
+}
+
+.ecs-invites-table .column-tokens {
+	width: 10%;
+}
+
+.ecs-invites-table .column-dates {
+	width: 30%;
+}
+
+.ecs-invites-table .column-actions {
+	width: 22%;
+	text-align: right;
+}
+
+/* Status badges
+   -------------------------------------------------------- */
+.ecs-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.5;
+}
+
+.ecs-badge--invited {
+	background: #e7f1fa;
+	color: #2271b1;
+}
+
+.ecs-badge--active {
+	background: #fef3cd;
+	color: #8a6d00;
+}
+
+.ecs-badge--completed {
+	background: #d4edda;
+	color: #155724;
+}
+
+/* Row action buttons
+   -------------------------------------------------------- */
+.ecs-row-actions {
+	display: flex;
+	gap: 8px;
+	justify-content: flex-end;
+}
+
+.ecs-row-actions .button {
+	padding: 2px 10px;
+	font-size: 12px;
+	line-height: 1.8;
+}
+
+/* Loading state
+   -------------------------------------------------------- */
+.ecs-loading {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+/* Empty state
+   -------------------------------------------------------- */
+.ecs-empty-state {
+	text-align: center;
+	padding: 24px;
+	color: #646970;
+	font-size: 13px;
+}

@@ -1,0 +1,1611 @@
+# Copyright (C) 2026 Rubberplants
+# This file is distributed under the same license as the Employer Credit Shop plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Employer Credit Shop 1.8.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/employer-credit-shop\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-21T10:19:46+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: employer-credit-shop\n"
+
+#. Plugin Name of the plugin
+#: employer-credit-shop.php
+msgid "Employer Credit Shop"
+msgstr ""
+
+#. Description of the plugin
+#: employer-credit-shop.php
+msgid "WooCommerce-based system where employers offer employees a one-time credit to spend on products via token-based shopping."
+msgstr ""
+
+#. Author of the plugin
+#: employer-credit-shop.php
+msgid "Rubberplants"
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:23
+msgid "Exports"
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:59
+#, php-format
+msgid "%d paid order"
+msgid_plural "%d paid orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/class-ecs-admin-exports.php:68
+msgid "Download picking slip (PDF)"
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:75
+msgid "Download order slips (PDF)"
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:79
+msgid "Includes processing and completed orders for this shop."
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:178
+#: admin/class-ecs-admin-invite.php:457
+#: admin/class-ecs-admin-invite.php:475
+msgid "Invalid shop."
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:181
+#: admin/class-ecs-admin-invite.php:346
+#: admin/class-ecs-admin-invite.php:377
+#: admin/class-ecs-admin-invite.php:404
+#: admin/class-ecs-admin-invite.php:434
+#: admin/class-ecs-admin-invite.php:461
+#: admin/class-ecs-admin-invite.php:479
+msgid "Unauthorized."
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:185
+msgid "Invalid request."
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php:188
+msgid "Dompdf is not installed. Run \"composer install\" in the plugin directory."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:31
+msgid "Invites"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:73
+msgid "Saving…"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:74
+#: admin/class-ecs-admin-invite.php:191
+msgid "Save and send"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:75
+msgid "Save only"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:76
+msgid "invited"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:77
+msgid "skipped (already invited)"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:78
+msgid "Invite resent successfully."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:79
+msgid "Resend invite email?"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:80
+msgid "Are you sure you want to delete this invite?"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:81
+msgid "Are you sure? This user has already activated their account."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:82
+msgid "Invite revoked. The user has been reset to invited status."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:83
+#: includes/class-ecs-auth.php:511
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:146
+msgid "Invite Email Message"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:148
+msgid "Optional personalized message from the employer, shown in the invite email."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:151
+msgid "Save message"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:153
+msgid "Saved!"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:162
+#: includes/class-ecs-order-received.php:113
+#: templates/cart-drawer.php:55
+#: templates/single-shop.php:148
+msgid "Total"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:166
+#: admin/class-ecs-admin-invite.php:252
+msgid "Invited"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:170
+#: admin/class-ecs-admin-invite.php:256
+msgid "Active"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:174
+#: admin/class-ecs-admin-invite.php:260
+#: admin/class-ecs-admin-invite.php:317
+msgid "Completed"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:184
+msgid "Add Invites"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:187
+msgid "Enter email addresses — one per line, or separated by commas or semicolons"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:196
+msgid "Send invite emails immediately"
+msgstr ""
+
+#. translators: %d: number of tokens per employee
+#: admin/class-ecs-admin-invite.php:205
+#, php-format
+msgid "Each employee will receive %d credits."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:212
+msgid "Please set a credit balance in the Shop Settings above before sending invites."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:227
+msgid "No invites yet. Add email addresses above to get started."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:248
+msgid "All"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:268
+msgid "Email"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:269
+msgid "Status"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:270
+msgid "Credits"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:271
+msgid "Dates"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:272
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: date string
+#: admin/class-ecs-admin-invite.php:290
+#, php-format
+msgid "Invited: %s"
+msgstr ""
+
+#. translators: %s: date string
+#: admin/class-ecs-admin-invite.php:294
+#, php-format
+msgid "Activated: %s"
+msgstr ""
+
+#. translators: %s: date string
+#: admin/class-ecs-admin-invite.php:298
+#, php-format
+msgid "Completed: %s"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:307
+msgid "Resend"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:310
+msgid "Delete"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:314
+msgid "Revoke"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:342
+msgid "Please enter at least one email address."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:354
+msgid "No valid email addresses found."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:368
+#: admin/class-ecs-admin-invite.php:395
+#: admin/class-ecs-admin-invite.php:425
+msgid "Invalid invite."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:373
+#: admin/class-ecs-admin-invite.php:400
+#: admin/class-ecs-admin-invite.php:430
+#: includes/class-ecs-auth.php:155
+msgid "Invite not found."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:385
+msgid "Could not resend invite."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:415
+msgid "Could not revoke invite."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php:446
+msgid "Could not delete invite."
+msgstr ""
+
+#. translators: %s: comma-separated list of missing plugin names
+#: employer-credit-shop.php:101
+#, php-format
+msgid "Employer Credit Shop requires the following plugins: %s"
+msgstr ""
+
+#: includes/class-ecs-auth.php:94
+msgid "This invite link is not valid."
+msgstr ""
+
+#: includes/class-ecs-auth.php:101
+msgid "This invite link is not valid for this shop."
+msgstr ""
+
+#: includes/class-ecs-auth.php:108
+msgid "This invite has already been used and the order is completed."
+msgstr ""
+
+#: includes/class-ecs-auth.php:115
+msgid "This shop is currently not available."
+msgstr ""
+
+#: includes/class-ecs-auth.php:144
+#: includes/class-ecs-auth.php:510
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-ecs-auth.php:160
+msgid "This email address does not match the invitation."
+msgstr ""
+
+#. translators: %d: number of seconds to wait
+#: includes/class-ecs-auth.php:174
+#, php-format
+msgid "Please wait %d seconds before requesting a new link."
+msgstr ""
+
+#: includes/class-ecs-auth.php:207
+msgid "We've sent you an email with a verification link. Check your inbox! This link can only be used once. If you need to log in again later, use the link in your original invite email."
+msgstr ""
+
+#: includes/class-ecs-auth.php:210
+msgid "Could not send the verification email. Please try again."
+msgstr ""
+
+#. translators: %s: employer name
+#: includes/class-ecs-auth.php:225
+#, php-format
+msgid "Verify your email — %s Shop"
+msgstr ""
+
+#. translators: %s: employer name
+#: includes/class-ecs-auth.php:235
+#, php-format
+msgid "Click the link to verify your email and enter the %s Shop."
+msgstr ""
+
+#: includes/class-ecs-auth.php:256
+#: templates/auth-form.php:43
+msgid "Verify your email"
+msgstr ""
+
+#: includes/class-ecs-auth.php:259
+msgid "Click the button below to verify your email address and enter the shop."
+msgstr ""
+
+#: includes/class-ecs-auth.php:266
+msgid "Verify & Enter Shop"
+msgstr ""
+
+#. translators: %d: number of minutes the link is valid
+#: includes/class-ecs-auth.php:271
+#, php-format
+msgid "This link expires in %d minutes."
+msgstr ""
+
+#. translators: %s: recipient email address
+#: includes/class-ecs-auth.php:278
+#, php-format
+msgid "This email was sent to %s."
+msgstr ""
+
+#: includes/class-ecs-auth.php:325
+msgid "This verification link is not valid. Use the link from the original invite mail to request a new one."
+msgstr ""
+
+#: includes/class-ecs-auth.php:324
+msgid "This verification link is not valid for this shop."
+msgstr ""
+
+#: includes/class-ecs-auth.php:366
+msgid "This verification link has already been used. Use the link from the original invite mail to request a new one."
+msgstr ""
+
+#: includes/class-ecs-auth.php:331
+msgid "This verification link has expired. Please request a new one."
+msgstr ""
+
+#: includes/class-ecs-auth.php:508
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-ecs-auth.php:509
+#: templates/auth-form.php:56
+msgid "Verify Email"
+msgstr ""
+
+#. translators: %d: seconds remaining until a new link can be requested
+#: includes/class-ecs-auth.php:513
+#, php-format
+msgid "Request a new link in %d s"
+msgstr ""
+
+#: includes/class-ecs-auth.php:514
+#: templates/auth-form.php:69
+msgid "Request a new link"
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:105
+msgid "Your cart is empty. Add products from the shop."
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:111
+msgid "In your cart"
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:128
+msgid "Remove"
+msgstr ""
+
+#. translators: %d: number of credits
+#: includes/class-ecs-cart-drawer.php:139
+#: includes/class-ecs-cart-drawer.php:161
+#: includes/class-ecs-order-received.php:115
+#: includes/class-ecs-security.php:380
+#: includes/class-ecs-security.php:388
+#: includes/class-ecs-token-display.php:131
+#: includes/class-ecs-token-display.php:248
+#: includes/class-ecs-token-display.php:394
+#: templates/cart-drawer.php:57
+#, php-format
+msgid "%d credit"
+msgid_plural "%d credits"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ecs-cart-drawer.php:154
+msgid "Donate your remainder"
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:155
+msgid "Every credit gets used"
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:164
+msgid "You have "
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:166
+msgid " left after this cart. Donate it to charity — nothing goes to waste."
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:171
+msgid "Choose a charity"
+msgstr ""
+
+#: includes/class-ecs-cart-drawer.php:185
+#, php-format
+msgid "Donate %d credit to charity"
+msgid_plural "Donate %d credits to charity"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ecs-checkout-delivery.php:54
+msgid "Almost there!"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:55
+msgid "Just a few details and your gift is on its way."
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:62
+msgid "Back to shop"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:124
+msgid "Choose delivery method"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:127
+#: includes/class-ecs-checkout-delivery.php:194
+msgid "Make a choice"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:128
+#: includes/class-ecs-checkout-delivery.php:273
+#: includes/class-ecs-shop-fields.php:225
+#: templates/pdf/pdf-order-slip.php:66
+msgid "Home delivery"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:129
+#: includes/class-ecs-checkout-delivery.php:274
+#: includes/class-ecs-shop-fields.php:226
+msgid "Pickup at location"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:182
+#: includes/class-ecs-checkout-delivery.php:278
+msgid "Pickup location"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:192
+msgid "Select a location"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:215
+msgid "Please choose a delivery method."
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:221
+msgid "Address details are required for home delivery."
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:228
+#: includes/class-ecs-checkout-delivery.php:234
+msgid "Please select a pickup location."
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:275
+#: includes/class-ecs-checkout-delivery.php:291
+msgid "Delivery method"
+msgstr ""
+
+#: includes/class-ecs-checkout-delivery.php:292
+msgid "Choose how you'd like your order shipped."
+msgstr ""
+
+#. translators: %d: number of remaining tokens
+#: includes/class-ecs-checkout-validation.php:121
+#, php-format
+msgid "You still have %d credit remaining. Please add more products or donate the remainder to charity."
+msgid_plural "You still have %d credits remaining. Please add more products or donate the remainder to charity."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tokens over budget
+#: includes/class-ecs-checkout-validation.php:132
+#: includes/class-ecs-checkout-validation.php:160
+#, php-format
+msgid "Your cart exceeds your credit balance by %d credit. Please remove some items."
+msgid_plural "Your cart exceeds your credit balance by %d credits. Please remove some items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ecs-checkout-validation.php:179
+msgid "Not logged in."
+msgstr ""
+
+#: includes/class-ecs-checkout-validation.php:184
+msgid "No remainder to donate."
+msgstr ""
+
+#: includes/class-ecs-checkout-validation.php:189
+msgid "No charity product is configured for this shop."
+msgstr ""
+
+#: includes/class-ecs-checkout-validation.php:209
+msgid "Charity product has an invalid price."
+msgstr ""
+
+#: includes/class-ecs-checkout-validation.php:214
+msgid "Cannot calculate charity quantity."
+msgstr ""
+
+#. translators: %d: number of tokens donated
+#: includes/class-ecs-checkout-validation.php:233
+#, php-format
+msgid "%d credits donated to charity."
+msgstr ""
+
+#: includes/class-ecs-checkout-validation.php:238
+msgid "Could not add charity product to cart."
+msgstr ""
+
+#: includes/class-ecs-install.php:71
+msgid "Credit Shopper"
+msgstr ""
+
+#. translators: %s: invalid email address
+#: includes/class-ecs-invite.php:57
+#, php-format
+msgid "Invalid email: %s"
+msgstr ""
+
+#. translators: %s: email address
+#: includes/class-ecs-invite.php:88
+#, php-format
+msgid "Could not create invite for %s."
+msgstr ""
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:125
+#, php-format
+msgid "You are invited to the %s Shop"
+msgstr ""
+
+#. translators: 1: employer name, 2: token balance
+#: includes/class-ecs-invite.php:135
+#, php-format
+msgid "You have been invited to the %1$s Shop! You have %2$d credits to spend."
+msgstr ""
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:159
+#, php-format
+msgid "You have been invited to the %s Shop!"
+msgstr ""
+
+#: includes/class-ecs-invite.php:165
+msgid "Your balance"
+msgstr ""
+
+#: includes/class-ecs-invite.php:166
+#: includes/class-ecs-token-display.php:258
+#: includes/class-ecs-token-display.php:473
+#: templates/single-shop.php:193
+msgid "credits"
+msgstr ""
+
+#: includes/class-ecs-invite.php:173
+msgid "Open your shop"
+msgstr ""
+
+#: includes/class-ecs-invite.php:176
+msgid "This link is personal and can only be used by you."
+msgstr ""
+
+#: includes/class-ecs-invite.php:218
+msgid "Donated to charity"
+msgstr ""
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:228
+#, php-format
+msgid "Your %s order is confirmed"
+msgstr ""
+
+#. translators: %s: employer name
+#: includes/class-ecs-invite.php:229
+msgid "Your order is confirmed"
+msgstr ""
+
+#: includes/class-ecs-invite.php:235
+msgid "Thanks for your order — it is on its way!"
+msgstr ""
+
+#: includes/class-ecs-invite.php:248
+msgid "Thank you for your order!"
+msgstr ""
+
+#: includes/class-ecs-invite.php:255
+msgid "Your order has been received and is being prepared. You will hear from us when it is ready."
+msgstr ""
+
+#: includes/class-ecs-invite.php:258
+msgid "Your items"
+msgstr ""
+
+#: includes/class-ecs-invite.php:268
+msgid "Questions? Just reply to this email."
+msgstr ""
+
+#. translators: %s: first name
+#: includes/class-ecs-order-received.php:83
+#, php-format
+msgid "Thank you, %s —"
+msgstr ""
+
+#: includes/class-ecs-order-received.php:87
+msgid "Thank you!"
+msgstr ""
+
+#: includes/class-ecs-order-received.php:91
+msgid "your gifts will come your way as soon as possible!"
+msgstr ""
+
+#: includes/class-ecs-order-received.php:97
+msgid "We've sent a confirmation to "
+msgstr ""
+
+#: includes/class-ecs-order-received.php:105
+msgid "Order"
+msgstr ""
+
+#: includes/class-ecs-order-received.php:109
+msgid "Date"
+msgstr ""
+
+#: includes/class-ecs-order-received.php:142
+msgid "Pickup location:"
+msgstr ""
+
+#: includes/class-ecs-order-received.php:159
+msgid "You can now close this page."
+msgstr ""
+
+#: includes/class-ecs-payment-gateway.php:15
+#: includes/class-ecs-payment-gateway.php:20
+#: includes/class-ecs-shop-fields.php:155
+#: templates/cart-drawer.php:30
+msgid "Credit Balance"
+msgstr ""
+
+#: includes/class-ecs-payment-gateway.php:16
+msgid "Pay using employer-provided credit balance."
+msgstr ""
+
+#: includes/class-ecs-payment-gateway.php:21
+msgid "Your order will be paid with your available credit balance."
+msgstr ""
+
+#: includes/class-ecs-payment-gateway.php:68
+msgid "Your invite is no longer active."
+msgstr ""
+
+#: includes/class-ecs-payment-gateway.php:77
+msgid "Your order exceeds your credit balance."
+msgstr ""
+
+#. translators: 1: number of credits, 2: employer name
+#: includes/class-ecs-payment-gateway.php:95
+#, php-format
+msgid "Paid with %1$d credits from %2$s shop."
+msgstr ""
+
+#: includes/class-ecs-security.php:162
+msgid "Your order has already been placed. Thank you for shopping!"
+msgstr ""
+
+#: includes/class-ecs-security.php:190
+msgid "This shop is currently closed."
+msgstr ""
+
+#: includes/class-ecs-security.php:219
+msgid "This product is not available in your shop."
+msgstr ""
+
+#: includes/class-ecs-security.php:242
+msgid "An item was removed from your cart because it is no longer available in your shop."
+msgstr ""
+
+#: includes/class-ecs-security.php:261
+msgid "Your order has already been placed. You cannot place another order."
+msgstr ""
+
+#. translators: %s: shop name
+#: includes/class-ecs-security.php:319
+#, php-format
+msgid "Back to %s Shop"
+msgstr ""
+
+#: includes/class-ecs-security.php:407
+msgid "Credit Shop:"
+msgstr ""
+
+#: includes/class-ecs-security.php:418
+#: includes/class-ecs-security.php:422
+#: includes/class-ecs-shop-fields.php:93
+msgid "Shop"
+msgstr ""
+
+#: includes/class-ecs-security.php:470
+#: includes/class-ecs-token-display.php:472
+msgid "credit"
+msgid_plural "credits"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ecs-shop-fields.php:81
+msgid "Add all visible"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:92
+msgid "Shops"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:94
+msgid "Add New"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:95
+msgid "Add New Shop"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:96
+msgid "Edit Shop"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:97
+msgid "New Shop"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:98
+msgid "View Shop"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:99
+msgid "Search Shops"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:100
+msgid "No shops found"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:101
+msgid "No shops found in trash"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:102
+msgid "Credit Shops"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:139
+msgid "Shop Settings"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:145
+msgid "Employer Name"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:149
+msgid "The employer's display name shown to employees."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:162
+msgid "Number of credits each employee receives. 3 credits = €1."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:168
+msgid "Shop Products"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:176
+msgid "Select the products available in this shop. Only products priced at or below the shop's credit balance are listed."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:182
+msgid "Shop Description"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:188
+msgid "Optional welcome text shown to employees."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:194
+msgid "Employer Logo"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:200
+msgid "Displayed in the shop header and invite emails."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:206
+msgid "Charity Products"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:214
+msgid "Optional products used to donate remaining credits. If more than one is added, employees choose which charity receives the donation."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:220
+msgid "Delivery Options"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:231
+msgid "Select which delivery methods are available for this shop."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:237
+msgid "Pickup Locations"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:251
+msgid "Add Location"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:255
+msgid "Location"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:260
+msgid "Add pickup locations employees can choose from at checkout."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:294
+msgid "Supplier info"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:298
+#: templates/pdf/pdf-order-slip.php:84
+#: templates/pdf/pdf-picking-slip.php:51
+msgid "Supplier"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:301
+msgid "Supplier name. Shown on picking slip and order slip PDFs."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:305
+msgid "Supplier number"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:308
+msgid "Reference number used by the supplier. Shown on PDFs next to the supplier name."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:335
+msgid "Shop Schedule"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:352
+msgid "Live"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:353
+msgid "Not live"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:366
+msgid "Go live on"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:370
+msgid "Go offline after"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php:378
+msgid "Shop is live from \"go live\" through the end of \"go offline\" day. Leave \"go offline\" empty to run indefinitely."
+msgstr ""
+
+#. translators: 1: remaining tokens, 2: total tokens
+#: includes/class-ecs-shop-layout.php:151
+#: templates/single-shop.php:84
+#, php-format
+msgid "%1$d / %2$d credits remaining"
+msgstr ""
+
+#. translators: 1: min tokens, 2: max tokens
+#: includes/class-ecs-token-display.php:169
+#, php-format
+msgid "%1$d–%2$d credits"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:406
+#: includes/class-ecs-token-display.php:465
+msgid "Add to Cart"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:410
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:462
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:463
+msgid "Adding…"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:464
+msgid "Added!"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:466
+msgid "credits remaining"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:467
+msgid "spent"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:468
+msgid "No products match your filters."
+msgstr ""
+
+#: includes/class-ecs-token-display.php:469
+#: templates/single-shop.php:171
+#: templates/single-shop.php:219
+msgid "All Products"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:470
+msgid "item"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:471
+msgid "items"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:474
+msgid "Donating…"
+msgstr ""
+
+#: includes/class-ecs-token-display.php:475
+msgid "Donate to charity"
+msgstr ""
+
+#: templates/auth-form.php:44
+msgid "Enter the email address your invitation was sent to."
+msgstr ""
+
+#: templates/auth-form.php:49
+msgid "Email address"
+msgstr ""
+
+#: templates/auth-form.php:66
+msgid "Check your email"
+msgstr ""
+
+#: templates/auth-form.php:78
+msgid "This shop requires an invitation. Please use the link from your invite email."
+msgstr ""
+
+#: templates/cart-drawer.php:14
+msgid "Shopping cart"
+msgstr ""
+
+#: templates/cart-drawer.php:20
+msgid "Your Cart"
+msgstr ""
+
+#: templates/cart-drawer.php:22
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/cart-drawer.php:25
+msgid "Close cart"
+msgstr ""
+
+#: templates/cart-drawer.php:34
+msgid "remaining"
+msgstr ""
+
+#: templates/cart-drawer.php:37
+msgid "of"
+msgstr ""
+
+#: templates/cart-drawer.php:39
+msgid "total"
+msgstr ""
+
+#: templates/cart-drawer.php:62
+msgid "Proceed to Checkout"
+msgstr ""
+
+#: templates/cart-drawer.php:66
+msgid "← Continue shopping"
+msgstr ""
+
+msgid "Your cart"
+msgstr ""
+
+msgid "Your cart is empty. Add products from above."
+msgstr ""
+
+msgid "Cart total"
+msgstr ""
+
+msgid "Remaining"
+msgstr ""
+
+msgid "Your balance is fully allocated"
+msgstr ""
+
+msgid "Proceed to checkout"
+msgstr ""
+
+#, php-format
+msgid "You have %d credit left to spend before you can checkout."
+msgid_plural "You have %d credits left to spend before you can checkout."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tokens to donate
+#, php-format
+msgid "Donate %d credits to charity"
+msgstr ""
+
+#, php-format
+msgid "You are %d credit over budget. Remove some items."
+msgid_plural "You are %d credits over budget. Remove some items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/pdf/pdf-order-slip.php:37
+msgid "No orders to print."
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:50
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:56
+msgid "Recipient"
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:63
+msgid "Delivery"
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:69
+msgid "Pickup at"
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:82
+#: templates/pdf/pdf-picking-slip.php:49
+msgid "Product"
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:83
+#: templates/pdf/pdf-picking-slip.php:50
+msgid "SKU"
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:85
+#: templates/pdf/pdf-picking-slip.php:52
+msgid "Supplier #"
+msgstr ""
+
+#: templates/pdf/pdf-order-slip.php:86
+#: templates/pdf/pdf-picking-slip.php:53
+msgid "Qty"
+msgstr ""
+
+#: templates/pdf/pdf-picking-slip.php:35
+msgid "Picking slip"
+msgstr ""
+
+#: templates/pdf/pdf-picking-slip.php:39
+#, php-format
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/pdf/pdf-picking-slip.php:40
+#, php-format
+msgid "%d unit"
+msgid_plural "%d units"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/pdf/pdf-picking-slip.php:44
+msgid "No items to pick yet."
+msgstr ""
+
+#: templates/shop-blocked.php:16
+msgid "Nothing to see here."
+msgstr ""
+
+#: templates/shop-blocked.php:17
+msgid "This page isn't publicly available."
+msgstr ""
+
+#: templates/shop-blocked.php:19
+msgid "Back to home"
+msgstr ""
+
+#. translators: %s: employer name
+#: templates/single-shop.php:101
+#, php-format
+msgid "Welcome to the %s Shop!"
+msgstr ""
+
+#. translators: %d: number of tokens
+#: templates/single-shop.php:113
+#, php-format
+msgid "You have %d credits to spend on anything you like. Browse the selection below, add items to your cart, and check out when you're ready. Happy shopping!"
+msgstr ""
+
+#: templates/single-shop.php:131
+msgid "Your Credit Balance"
+msgstr ""
+
+#. translators: %d: tokens spent
+#: templates/single-shop.php:138
+#, php-format
+msgid "%d spent"
+msgstr ""
+
+#: templates/single-shop.php:152
+msgid "In Cart"
+msgstr ""
+
+#: templates/single-shop.php:156
+msgid "Left"
+msgstr ""
+
+#: templates/single-shop.php:166
+msgid "Categories"
+msgstr ""
+
+#: templates/single-shop.php:191
+msgid "Max Price"
+msgstr ""
+
+#: templates/single-shop.php:208
+msgid "Clear All"
+msgstr ""
+
+#: templates/single-shop.php:209
+msgid "Apply"
+msgstr ""
+
+# --- Added in 1.3.0 — 1.5.0 ---
+
+#: admin/class-ecs-admin-invite.php
+msgid "Reset this employee back to invited? This <strong>regenerates their invite link</strong> and clears their order link. If the order still exists and is not cancelled, it will be cancelled."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php
+msgid "Invite reset. The employee can now choose again."
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php
+msgid "Reset"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php
+msgid "Could not reset invite."
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php
+msgid "Download order overview (PDF)"
+msgstr ""
+
+#: admin/class-ecs-admin-exports.php
+msgid "Pickup"
+msgstr ""
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Order overview"
+msgstr ""
+
+#: templates/pdf/pdf-order-overview.php
+msgid "No orders yet."
+msgstr ""
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Customer"
+msgstr ""
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Items"
+msgstr ""
+
+#: templates/pdf/pdf-order-overview.php
+msgid "Totals"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Remove all"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Save balance"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Saved — products list refreshed."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Click after changing the balance to refresh the budget filter on the products picker"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Could not save balance."
+msgstr ""
+
+#: includes/class-ecs-invite.php
+msgid "Cancelled because the credit-shop invite was reset."
+msgstr ""
+
+# --- Added in 1.6.0 ---
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Close shop"
+msgstr ""
+
+#. translators: %s: date the shop was closed
+#: admin/class-ecs-admin-close-shop.php
+msgid "This shop was closed on %s."
+msgstr ""
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "No new shoppers can enter. Existing orders are preserved."
+msgstr ""
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Closing deletes credit-shopper accounts linked to this shop. Orders are kept for administrative purposes. This cannot be undone."
+msgstr ""
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Closing this shop will <strong>permanently delete all credit-shopper accounts</strong> linked to it and move the shop to trash. Orders are kept for administrative purposes. <strong>This cannot be undone.</strong>"
+msgstr ""
+
+#. translators: %s: shop name the admin must type to confirm
+#: admin/class-ecs-admin-close-shop.php
+msgid "To confirm, type the shop name exactly: %s"
+msgstr ""
+
+#. translators: 1: shop name, 2: number of WP users deleted, 3: number of WP users unlinked
+#: admin/class-ecs-admin-close-shop.php
+msgid "Shop \"%1$s\" closed and moved to trash. %2$d account(s) deleted, %3$d unlinked."
+msgstr ""
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "Could not close shop."
+msgstr ""
+
+#: admin/class-ecs-admin-close-shop.php
+msgid "This shop is already closed."
+msgstr ""
+
+# --- Added in 1.7.0 (admin modal) ---
+
+#: admin/class-ecs-admin-invite.php
+msgid "Reset invite"
+msgstr ""
+
+#: admin/class-ecs-admin-close-shop.php
+#: admin/class-ecs-admin-invite.php
+msgid "Cancel"
+msgstr ""
+
+#: admin/class-ecs-admin-invite.php
+msgid "Also send a new invite email"
+msgstr ""
+
+# --- Added in 1.8.0 (PDF tweaks) ---
+
+#: templates/pdf/pdf-picking-slip.php
+msgid "Donations"
+msgstr ""
+
+# --- Added in 1.10.0 (storefront colour palette) ---
+
+#: includes/class-ecs-shop-fields.php
+msgid "Primary Color"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Brand colour for buttons, balance, gradients and accents across the shop, cart, checkout and order pages. Lighter and darker shades are derived automatically. Leave as the default amber to keep the standard look."
+msgstr ""
+
+# --- Added in 1.10.1 (multi-shop cart isolation + admin schedule column) ---
+
+#: includes/class-ecs-security.php
+msgid "You already have items from another shop in your cart. Empty it before adding products from this shop."
+msgstr ""
+
+#: includes/class-ecs-security.php
+msgid "This product is not available in your shop."
+msgstr ""
+
+#: includes/class-ecs-security.php
+msgid "An item was removed from your cart because it is no longer available in your shop."
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Schedule"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Closed"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "No schedule"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Scheduled"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "Ended"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+#, php-format
+msgid "from %s"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+#, php-format
+msgid "until %s"
+msgstr ""
+
+#: includes/class-ecs-shop-fields.php
+msgid "ongoing"
+msgstr ""
+
+# --- Added in 1.11.0 (product sorting) ---
+
+#: templates/single-shop.php
+msgid "Sort by"
+msgstr ""
+
+#: templates/single-shop.php
+msgid "Name: A → Z"
+msgstr ""
+
+#: templates/single-shop.php
+msgid "Name: Z → A"
+msgstr ""
+
+#: templates/single-shop.php
+msgid "Price: low to high"
+msgstr ""
+
+#: templates/single-shop.php
+msgid "Price: high to low"
+msgstr ""
+
+# --- Added in 1.12.0 (FAQ lightbox) ---
+
+#: includes/class-ecs-shop-layout.php
+msgid "FAQ"
+msgstr ""
+
+#: includes/class-ecs-shop-layout.php
+msgid "Frequently asked questions"
+msgstr ""
+
+#: includes/class-ecs-shop-layout.php
+msgid "Close"
+msgstr ""
+
+# --- Added in 1.14.0 (cross-shop cart notice) ---
+
+#: includes/class-ecs-shop-layout.php
+#, php-format
+msgid "You have a cart from %1$s (%2$d credits). Empty it to start shopping %3$s."
+msgstr ""
+
+#: includes/class-ecs-shop-layout.php
+msgid "Empty cart & shop here"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Product import"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import products"
+msgstr ""
+
+#. translators: 1: records processed so far, 2: total records in the feed
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Processed: %1$s of %2$s"
+msgstr ""
+
+#. translators: 1: created, 2: updated, 3: skipped, 4: deleted record counts
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Created: %1$s · Updated: %2$s · Skipped: %3$s · Deleted: %4$s"
+msgstr ""
+
+#. translators: 1: created, 2: updated, 3: skipped, 4: deleted record counts
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Import finished: %1$s created, %2$s updated, %3$s skipped, %4$s deleted."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The import stopped before it finished. Please contact your developer."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Run import now"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import running…"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Could not load the import status."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import started. It runs in the background and may take a few minutes."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "An import is already running. Please wait until it finishes."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The import could not be started. Please contact your developer."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "WP All Import is not active."
+msgstr ""
+
+#. translators: %d: WP All Import import ID
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Import #%d not found."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Status:"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Import progress"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Last activity:"
+msgstr ""
+
+#. translators: %d: number of minutes without import progress
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "No progress for more than %d minutes. The processing cron may not be running. Please contact your developer."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Queued: waiting for the processing cron"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Importing"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Finishing up (removing missing items)"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Finished"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Idle"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The product lists appear here after the next import run."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Created"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Updated"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Skipped"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Deleted"
+msgstr ""
+
+#. translators: %s: date and time the import run started
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Products in the run of %s"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "Products in the last run"
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "The lists are updated when the import has finished."
+msgstr ""
+
+#: admin/class-ecs-admin-client-import.php
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of skipped records that have no product to list
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Not listed here: %d skipped record(s) without a matching product or skipped by a filter rule."
+msgstr ""
+
+#. translators: %d: number of products missing from the import file that were already unpublished before this run
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "Not listed here: %d product(s) that were already unpublished in an earlier run."
+msgstr ""
+
+#. translators: %d: product ID
+#: admin/class-ecs-admin-client-import.php
+#, php-format
+msgid "#%d (no longer exists)"
+msgstr ""
+
+#. Marker after a product name on the picking slip when the product no longer exists.
+#: templates/pdf/pdf-picking-slip.php
+msgid "(deleted)"
+msgstr ""
+
+#. translators: %s: pickup location
+#: templates/pdf/pdf-order-overview.php
+#, php-format
+msgid "Pickup: %s"
+msgstr ""
+
+#. translators: %s: delivery address on one line
+#: templates/pdf/pdf-order-overview.php
+#, php-format
+msgid "Home delivery: %s"
+msgstr ""
