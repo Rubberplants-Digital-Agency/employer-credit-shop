@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Employer Credit Shop
  * Description: WooCommerce-based system where employers offer employees a one-time credit to spend on products via token-based shopping.
- * Version:     1.25.0
+ * Version:     1.25.1
  * Author:      Rubberplants
  * Author URI:  https://rubberplants.nl/
  * License:     GPL-2.0-or-later
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ECS_VERSION', '1.25.0' );
+define( 'ECS_VERSION', '1.25.1' );
 define( 'ECS_PLUGIN_FILE', __FILE__ );
 define( 'ECS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ECS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
