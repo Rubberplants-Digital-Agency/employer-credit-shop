@@ -21,7 +21,7 @@ defined( 'ABSPATH' ) || exit;
 	table { width: 100%; border-collapse: collapse; }
 	th, td { padding: 8px 10px; border-bottom: 1px solid #e2e2e2; text-align: left; vertical-align: top; }
 	th { background: #fdf0d5; color: #5e3c00; font-weight: 700; font-size: 10pt; text-transform: uppercase; letter-spacing: 0.5px; }
-	td.qty, th.qty { text-align: right; width: 70px; }
+	td.qty, th.qty { text-align: center; width: 70px; }
 	td.qty { font-weight: 700; font-size: 12pt; color: #b87700; }
 	td.sku, th.sku { color: #555; font-size: 9pt; width: 110px; }
 	td.supplier, th.supplier { color: #555; font-size: 9pt; }
@@ -54,10 +54,10 @@ defined( 'ABSPATH' ) || exit;
 			<thead>
 				<tr>
 					<th><?php esc_html_e( 'Product', 'employer-credit-shop' ); ?></th>
+					<th class="qty"><?php esc_html_e( 'Qty', 'employer-credit-shop' ); ?></th>
 					<th class="sku"><?php esc_html_e( 'SKU', 'employer-credit-shop' ); ?></th>
 					<th class="supplier"><?php esc_html_e( 'Supplier', 'employer-credit-shop' ); ?></th>
 					<th class="supplier-number"><?php esc_html_e( 'Supplier #', 'employer-credit-shop' ); ?></th>
-					<th class="qty"><?php esc_html_e( 'Qty', 'employer-credit-shop' ); ?></th>
 				</tr>
 			</thead>
 			<tbody>
@@ -69,10 +69,10 @@ defined( 'ABSPATH' ) || exit;
 								<span class="deleted"><?php esc_html_e( '(deleted)', 'employer-credit-shop' ); ?></span>
 							<?php endif; ?>
 						</td>
+						<td class="qty"><?php echo (int) $row['qty']; ?></td>
 						<td class="sku"><?php echo esc_html( $row['sku'] ); ?></td>
 						<td class="supplier"><?php echo esc_html( $row['supplier'] ); ?></td>
 						<td class="supplier-number"><?php echo esc_html( $row['supplier_number'] ); ?></td>
-						<td class="qty"><?php echo (int) $row['qty']; ?></td>
 					</tr>
 				<?php endforeach; ?>
 			</tbody>
@@ -85,10 +85,10 @@ defined( 'ABSPATH' ) || exit;
 			<thead>
 				<tr>
 					<th><?php esc_html_e( 'Product', 'employer-credit-shop' ); ?></th>
+					<th class="qty"><?php esc_html_e( 'Credits', 'employer-credit-shop' ); ?></th>
 					<th class="sku"><?php esc_html_e( 'SKU', 'employer-credit-shop' ); ?></th>
 					<th class="supplier"><?php esc_html_e( 'Supplier', 'employer-credit-shop' ); ?></th>
 					<th class="supplier-number"><?php esc_html_e( 'Supplier #', 'employer-credit-shop' ); ?></th>
-					<th class="qty"><?php esc_html_e( 'Credits', 'employer-credit-shop' ); ?></th>
 				</tr>
 			</thead>
 			<tbody>
@@ -100,10 +100,10 @@ defined( 'ABSPATH' ) || exit;
 								<span class="deleted"><?php esc_html_e( '(deleted)', 'employer-credit-shop' ); ?></span>
 							<?php endif; ?>
 						</td>
+						<td class="qty"><?php echo (int) $row['qty']; ?></td>
 						<td class="sku"><?php echo esc_html( $row['sku'] ); ?></td>
 						<td class="supplier"><?php echo esc_html( $row['supplier'] ); ?></td>
 						<td class="supplier-number"><?php echo esc_html( $row['supplier_number'] ); ?></td>
-						<td class="qty"><?php echo (int) $row['qty']; ?></td>
 					</tr>
 				<?php endforeach; ?>
 			</tbody>

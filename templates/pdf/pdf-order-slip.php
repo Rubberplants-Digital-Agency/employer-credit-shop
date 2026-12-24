@@ -24,7 +24,7 @@ defined( 'ABSPATH' ) || exit;
 	table.items { width: 100%; border-collapse: collapse; }
 	table.items th, table.items td { padding: 8px 10px; border-bottom: 1px solid #e2e2e2; text-align: left; vertical-align: top; }
 	table.items th { background: #fdf0d5; color: #5e3c00; font-weight: 700; font-size: 10pt; text-transform: uppercase; letter-spacing: 0.5px; }
-	table.items td.qty, table.items th.qty { text-align: right; width: 60px; font-weight: 700; }
+	table.items td.qty, table.items th.qty { text-align: center; width: 60px; font-weight: 700; }
 	table.items td.sku, table.items th.sku { color: #555; font-size: 9pt; width: 100px; }
 	table.items td.supplier, table.items th.supplier { color: #555; font-size: 9pt; }
 	table.items td.supplier-number, table.items th.supplier-number { color: #555; font-size: 9pt; width: 100px; }
@@ -74,10 +74,10 @@ defined( 'ABSPATH' ) || exit;
 				<thead>
 					<tr>
 						<th><?php esc_html_e( 'Product', 'employer-credit-shop' ); ?></th>
+						<th class="qty"><?php esc_html_e( 'Qty', 'employer-credit-shop' ); ?></th>
 						<th class="sku"><?php esc_html_e( 'SKU', 'employer-credit-shop' ); ?></th>
 						<th class="supplier"><?php esc_html_e( 'Supplier', 'employer-credit-shop' ); ?></th>
 						<th class="supplier-number"><?php esc_html_e( 'Supplier #', 'employer-credit-shop' ); ?></th>
-						<th class="qty"><?php esc_html_e( 'Qty', 'employer-credit-shop' ); ?></th>
 					</tr>
 				</thead>
 				<tbody>
@@ -90,10 +90,10 @@ defined( 'ABSPATH' ) || exit;
 						?>
 						<tr>
 							<td><?php echo esc_html( $item->get_name() ); ?></td>
+							<td class="qty"><?php echo (int) $item->get_quantity(); ?></td>
 							<td class="sku"><?php echo esc_html( $sku ); ?></td>
 							<td class="supplier"><?php echo esc_html( $supplier ); ?></td>
 							<td class="supplier-number"><?php echo esc_html( $supp_num ); ?></td>
-							<td class="qty"><?php echo (int) $item->get_quantity(); ?></td>
 						</tr>
 					<?php endforeach; ?>
 				</tbody>

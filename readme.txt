@@ -4,7 +4,7 @@ Tags: woocommerce, gift shop, employee gifts, credits, invitations
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.25.1
+Stable tag: 1.25.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -35,6 +35,9 @@ It requires WooCommerce and Advanced Custom Fields PRO. The product import page 
 Updates come from the GitHub releases and show under Dashboard → Updates like any other plugin's, auto-updates included. Install only from the `employer-credit-shop.zip` release asset, so the plugin sits in a folder named `employer-credit-shop`: GitHub's "Source code" zips unpack to another folder name (such as `employer-credit-shop-main`) and do not get updates.
 
 == Changelog ==
+
+= 1.25.2 =
+* The quantity on order slips and picking slips is now shown right after the product name.
 
 = 1.25.1 =
 * First release from the public repository. Same code as 1.25.0.
